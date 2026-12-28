@@ -734,10 +734,10 @@
         // =========================================================================
         const STORE_CONFIG = {
             storeName: "Anime Pixel Legends Store",
-            whatsappNumber: "6281234567890", // Format internasional tanpa +
-            telegramUsername: "animepixellegends_admin", // Tanpa @
+            whatsappNumber: "6289515401521", // Format internasional tanpa +
+            telegramUsername: "QQ7Store", // Tanpa @
             // Opsional: jika pakai 1 sheet gabungan
-            googleSheetsCsvUrl: "",
+            googleSheetsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRLNzY4ZHjU_Bg8uFKHUYx-9Y8FtazlFuxdpR1bRmXEKJBXnIYSz9D6BM8H7EMMQ3Ieb2_uO9dJrAal/pub?output=csv",
             // Direkomendasikan: 5 tab terpisah di Google Sheets (Publish each sheet as CSV)
             sheetUrls: {
                 "Passes": "",
@@ -1276,15 +1276,39 @@
         // =========================================================================
         // OPSIONAL: LIVE SYNC GOOGLE SHEETS CSV (MENDUKUNG 5 TAB TERPISAH)
         // =========================================================================
+        function splitCsvLine(line) {
+            const result = [];
+            let current = "";
+            let inQuotes = false;
+            for (let i = 0; i < line.length; i++) {
+                const ch = line[i];
+                if (ch === '"') {
+                    if (inQuotes && line[i + 1] === '"') {
+                        current += '"';
+                        i++;
+                    } else {
+                        inQuotes = !inQuotes;
+                    }
+                } else if (ch === "," && !inQuotes) {
+                    result.push(current.trim());
+                    current = "";
+                } else {
+                    current += ch;
+                }
+            }
+            result.push(current.trim());
+            return result;
+        }
+
         function parseProductsCsv(text, defaultCategory = "Passes") {
             const rows = text.split(/\r?\n/).filter((r) => r.trim());
             if (rows.length < 2) return [];
-            const headers = rows[0].split(",").map((h) => h.trim().toLowerCase());
+            const headers = splitCsvLine(rows[0]).map((h) => h.trim().toLowerCase());
             const parsed = [];
             for (let i = 1; i < rows.length; i++) {
-                const cols = rows[i].split(",").map((c) => c.trim().replace(/^"|"$/g, ""));
+                const cols = splitCsvLine(rows[i]);
                 const obj = {};
-                headers.forEach((h, idx) => { obj[h] = cols[idx] || ""; });
+                headers.forEach((h, idx) => { obj[h] = (cols[idx] || "").replace(/^"|"$/g, ""); });
                 if (obj.id && obj.name && obj.price) {
                     const rowStatus = String(obj.status || "READY").trim().toUpperCase();
                     if (rowStatus === "HIDE" || rowStatus === "FALSE") continue;
@@ -1292,7 +1316,7 @@
                         id: obj.id,
                         name: obj.name,
                         category: obj.category || defaultCategory,
-                        price: parseInt(obj.price.replace(/[^0-9]/g, ""), 10) || 0,
+                        price: parseInt(String(obj.price).replace(/[^0-9]/g, ""), 10) || 0,
                         rarity: (obj.rarity || "rare").toLowerCase(),
                         badge: obj.badge || "",
                         desc: obj.desc || "Via Gift / Trade In-Game",
@@ -1329,7 +1353,12 @@
                 }
 
                 if (merged.length > 0) {
-                    PRODUCTS = merged;
+                    // Gabungkan data dari Google Sheets berdasarkan ID agar kategori lain yang belum di-publish tidak hilang
+                    const productMap = new Map(PRODUCTS.map((p) => [p.id, p]));
+                    merged.forEach((item) => {
+                        productMap.set(item.id, item);
+                    });
+                    PRODUCTS = Array.from(productMap.values());
                     document.getElementById("sheetSyncBadge")?.classList.remove("hidden");
                     renderProducts(true);
                 }
