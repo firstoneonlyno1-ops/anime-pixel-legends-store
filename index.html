@@ -1,610 +1,1436 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anime Pixel Legends Store — Passes, Bundles, Heroes, Pets & Gear</title>
-  <meta name="description" content="Toko item Roblox Anime Pixel Legends (Passes, Bundles & Skins, Heroes, Pets & Eggs, Gear) via Gift & Trade. Online 24/7, pembayaran lokal Indonesia, checkout WhatsApp & Telegram." />
-  <meta name="keywords" content="Anime Pixel Legends, Roblox Anime Pixel Legends, gamepass Anime Pixel Legends, item Anime Pixel Legends, toko roblox indonesia" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#7c3aed" />
-  <link rel="canonical" href="https://domain-anda.example/" />
-  <link rel="manifest" href="/site.webmanifest" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0d17'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%237c3aed'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%2322d3ee'/%3E%3C/svg%3E" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Pixel Legends Store — Top Up Gamepass, Heroes, Pets &amp; Gear Termurah</title>
 
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="id_ID" />
-  <meta property="og:title" content="Anime Pixel Legends Store" />
-  <meta property="og:description" content="Beli Gamepass, Bundles, Heroes, Pets & Gear Roblox Anime Pixel Legends Online 24/7." />
-  <meta name="twitter:card" content="summary_large_image" />
+    <!-- ======================== SEO & METADATA UTAMA ======================== -->
+    <meta name="description" content="Beli item Roblox Anime Pixel Legends termurah dan terpercaya 24 jam! Tersedia Gamepass (2x Drops, VIP), Heroes (Soul King, Absolute Despair), Pets (Ten Tails, Wish Dragon), Skins, dan Gear. Pengiriman cepat via Gift & Trade In-Game.">
+    <meta name="keywords" content="beli item anime pixel legends, top up anime pixel legends, gamepass anime pixel legends, soul king, ten tails, 2x drops, vip, heroes anime pixel legends, pets roblox murah, terpercaya, 24 jam, itemku anime pixel legends">
+    <meta name="author" content="Anime Pixel Legends Store">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0b0b18">
+    <link rel="canonical" href="https://yourdomain.com/">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+    <!-- Open Graph / Facebook / WhatsApp Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Anime Pixel Legends Store">
+    <meta property="og:title" content="Anime Pixel Legends Store — Top Up Gamepass, Heroes, Pets & Gear Termurah">
+    <meta property="og:description" content="Toko item & gamepass Roblox Anime Pixel Legends terpercaya ONLINE 24/7. Proses 1-5 menit via Gift/Trade In-Game. Pembayaran QRIS, DANA, OVO, GoPay, BCA, SeaBank, Mandiri.">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:image" content="https://placehold.co/1200x630/0b081b/fbbf24?text=Anime+Pixel+Legends+Store">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Store",
-    "name": "Anime Pixel Legends Store",
-    "description": "Toko item dan gamepass Roblox Anime Pixel Legends via Gift & Trade.",
-    "priceRange": "Rp 100 - Rp 149.999",
-    "currenciesAccepted": "IDR"
-  }
-  </script>
+    <!-- Twitter Card Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Anime Pixel Legends Store — Top Up Gamepass, Heroes, Pets & Gear Termurah">
+    <meta name="twitter:description" content="Beli Gamepass, Heroes, Pets & Gear Anime Pixel Legends termurah. Online 24/7, Fast Respond, Voucher HERO2000 & PIXEL5000!">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/0b081b/fbbf24?text=Anime+Pixel+Legends+Store">
 
-  <style>
-    :root {
-      --bg: #0b0d17;
-      --panel: #13182b;
-      --panel-2: #1a213b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #7c3aed;
-      --cyan: #22d3ee;
-      --gold: #facc15;
-      --crimson: #ef4444;
-      --green: #22c55e;
-      --border: #2e3a5f;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-    }
-    .scanlines {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 1;
-      background: repeating-linear-gradient(
-        to bottom,
-        rgba(255, 255, 255, 0.025) 0px,
-        rgba(255, 255, 255, 0.025) 1px,
-        transparent 1px,
-        transparent 3px
-      );
-    }
-    .pixel-font { font-family: "Press Start 2P", monospace; }
-    .silk-font { font-family: "Silkscreen", monospace; }
+    <!-- Favicon SVG Data URI (Bebas 404) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230b081b'/%3E%3Crect x='6' y='6' width='52' height='52' rx='4' fill='none' stroke='%23fbbf24' stroke-width='4'/%3E%3Crect x='16' y='38' width='32' height='10' fill='%23fbbf24'/%3E%3Crect x='16' y='20' width='8' height='18' fill='%23fbbf24'/%3E%3Crect x='28' y='14' width='8' height='24' fill='%23fde047'/%3E%3Crect x='40' y='20' width='8' height='18' fill='%23fbbf24'/%3E%3Crect x='28' y='40' width='8' height='6' fill='%23ff2e63'/%3E%3C/svg%3E">
+    <!-- Path relatif aman untuk GitHub Pages -->
+    <link rel="manifest" href="./site.webmanifest">
 
-    .ticker {
-      background: linear-gradient(90deg, #4c1d95, #0e7490, #4c1d95);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 8px 16px;
-      text-align: center;
-      position: relative;
-      z-index: 20;
-    }
-    .dot-online {
-      display: inline-block;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.8);
-      animation: pulse 1.6s infinite;
-      margin-right: 6px;
-      vertical-align: middle;
-    }
-    @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.8); }
-      70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(11, 13, 23, 0.94);
-      backdrop-filter: blur(8px);
-      border-bottom: 2px solid var(--border);
-    }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; position: relative; z-index: 2; }
-    .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; }
-    .badge-247 {
-      background: rgba(34, 197, 94, 0.14);
-      border: 1px solid var(--green);
-      color: #86efac;
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .btn {
-      border: 2px solid var(--cyan);
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
-      padding: 10px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 13px;
-    }
-    .btn:active { transform: translateY(1px); }
-    .btn-ghost { background: var(--panel-2); border-color: var(--border); }
-
-    .hero {
-      padding: 36px 0 24px;
-      background: radial-gradient(circle at 20% 15%, rgba(124, 58, 237, 0.35), transparent 55%),
-                  radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.22), transparent 50%);
-    }
-    .hero h1 { font-size: clamp(18px, 3vw, 28px); line-height: 1.45; margin: 10px 0; }
-    .hero p { color: var(--muted); max-width: 680px; margin: 0 0 18px; }
-
-    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
-    .tab {
-      padding: 9px 14px;
-      border-radius: 8px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-weight: 700;
-      cursor: pointer;
-      font-size: 13px;
-    }
-    .tab.active { background: var(--accent); color: #fff; border-color: var(--cyan); }
-    .search {
-      flex: 1 1 240px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-size: 14px;
-    }
-
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 14px; padding-bottom: 48px; }
-    .card {
-      background: var(--panel);
-      border: 2px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .card[data-rarity="Mythic"] { border-color: #ef4444; box-shadow: 0 0 18px rgba(239, 68, 68, 0.16); }
-    .card[data-rarity="Legendary"] { border-color: #facc15; box-shadow: 0 0 14px rgba(250, 204, 21, 0.12); }
-    .rarity { display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: var(--panel-2); color: var(--cyan); }
-    .title { font-weight: 800; font-size: 15px; margin: 8px 0 4px; }
-    .meta { font-size: 12px; color: var(--muted); }
-    .price { font-weight: 800; font-size: 16px; color: var(--gold); }
-
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.65);
-      display: none;
-      justify-content: flex-end;
-      z-index: 60;
-    }
-    .drawer-backdrop.open { display: flex; }
-    .drawer {
-      width: min(430px, 100%);
-      height: 100%;
-      background: var(--panel);
-      border-left: 2px solid var(--border);
-      padding: 18px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .field { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
-    .cart-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px; background: var(--panel-2); border-radius: 8px; }
-
-    /* Live Chat Widget (tanpa drag agar klik selalu pasti jalan) */
-    .chat-widget { position: fixed; right: 18px; bottom: 18px; z-index: 99999; }
-    .chat-popup {
-      display: none;
-      width: 280px;
-      background: var(--panel);
-      border: 2px solid var(--cyan);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 10px;
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
-    }
-    .chat-popup.open { display: block; }
-    .chat-links { display: grid; gap: 8px; margin-top: 10px; }
-    .chat-links a {
-      text-decoration: none;
-      text-align: center;
-      padding: 10px;
-      border-radius: 8px;
-      font-weight: 700;
-      color: #fff;
-    }
-    .wa-link { background: #16a34a; }
-    .tg-link { background: #0284c7; }
-
-    footer { border-top: 1px solid var(--border); padding: 24px 0 44px; color: var(--muted); font-size: 13px; }
-  </style>
-</head>
-<body>
-  <div class="scanlines"></div>
-  <div class="ticker"><span class="dot-online"></span>ONLINE 24/7 • PROSES CEPAT VIA GIFT & TRADE • VOUCHER: HERO2000 & PIXEL5000</div>
-
-  <header>
-    <div class="wrap nav">
-      <div class="brand">
-        <span class="pixel-font" style="color:var(--cyan);font-size:13px;">APL</span>
-        <span>Anime Pixel Legends Store</span>
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-        <span class="badge-247"><span class="dot-online"></span>ONLINE 24/7</span>
-        <button type="button" class="btn" id="openCartBtn">Keranjang (<span id="cartCount">0</span>)</button>
-      </div>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="wrap">
-      <div class="silk-font" style="color:var(--gold);font-size:13px;">ROBLOX MARKETPLACE • INDONESIAN STOREFRONT</div>
-      <h1 class="pixel-font">ANIME PIXEL LEGENDS STORE</h1>
-      <p>Belanja Passes, Bundles & Skins, Heroes, Pets & Eggs, serta Gear dengan harga IDR kompetitif. Sinkronisasi harga otomatis dari Google Sheets CSV.</p>
-      <div class="toolbar">
-        <div class="tabs" id="categoryTabs"></div>
-        <input type="search" id="searchInput" class="search" placeholder="Cari item (misal: 2x DROPS, Soul King, Ten Tails)..." />
-      </div>
-      <div class="meta" id="syncStatus">Memuat katalog...</div>
-    </div>
-  </section>
-
-  <main class="wrap">
-    <div class="grid" id="productGrid"></div>
-  </main>
-
-  <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <div><strong>Anime Pixel Legends Store</strong> — Status Admin: Online 24/7</div>
-      <div>Pastikan penulisan <code>@username</code> Roblox sudah benar sebelum checkout.</div>
-    </div>
-  </footer>
-
-  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
-    <aside class="drawer" role="dialog" aria-label="Keranjang Belanja">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <strong>Keranjang Pesanan</strong>
-        <button type="button" class="btn btn-ghost" id="closeCartBtn">Tutup</button>
-      </div>
-      <div id="cartItems"></div>
-
-      <label class="meta">Username Roblox (@username)</label>
-      <input type="text" id="robloxUsername" class="field" placeholder="contoh: @PlayerPixel" />
-
-      <label class="meta">Metode Pembayaran Lokal</label>
-      <select id="paymentMethod" class="field"></select>
-
-      <label class="meta">Kode Voucher</label>
-      <div style="display:flex;gap:8px;">
-        <input type="text" id="voucherInput" class="field" placeholder="HERO2000 atau PIXEL5000" />
-        <button type="button" class="btn btn-ghost" id="applyVoucherBtn">Pakai</button>
-      </div>
-      <div class="meta" id="voucherMsg"></div>
-
-      <div style="background:var(--panel-2);padding:12px;border-radius:8px;font-size:14px;">
-        <div>Subtotal: <strong id="subtotalText">Rp 0</strong></div>
-        <div>Diskon: <strong id="discountText">Rp 0</strong></div>
-        <div>Total Bayar: <strong id="totalText" style="color:var(--gold);">Rp 0</strong></div>
-      </div>
-
-      <button type="button" class="btn" id="checkoutWaBtn" style="background:#16a34a;border-color:#86efac;">Checkout via WhatsApp</button>
-      <button type="button" class="btn" id="checkoutTgBtn" style="background:#0284c7;border-color:#7dd3fc;">Checkout via Telegram</button>
-    </aside>
-  </div>
-
-  <div class="chat-widget" id="chatWidget">
-    <div class="chat-popup" id="chatPopup">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <strong><span class="dot-online"></span>Live Chat 24/7</strong>
-        <button type="button" class="btn btn-ghost" id="closeChatBtn" style="padding:4px 8px;">×</button>
-      </div>
-      <p class="meta" style="margin:8px 0 0;">Butuh bantuan Gift/Trade atau cek stok?</p>
-      <div class="chat-links">
-        <a class="wa-link" id="popupWaLink" target="_blank" rel="noopener">Chat WhatsApp</a>
-        <a class="tg-link" id="popupTgLink" target="_blank" rel="noopener">Chat Telegram</a>
-      </div>
-    </div>
-    <button type="button" class="btn" id="toggleChatBtn">Live Chat 24/7</button>
-  </div>
-
-  <script>
-    const STORE_CONFIG = {
-      storeName: "Anime Pixel Legends Store",
-      whatsappNumber: "6281234567890",
-      telegramUsername: "admin_apl",
-      defaultCategory: "Passes",
-      googleSheetsCsvUrl: "",
-      vouchersCsvUrl: "",
-      autoRefreshSeconds: 60
-    };
-
-    const CATEGORIES = ["Passes", "Bundles & Skins", "Heroes", "Pets & Eggs", "Gear"];
-
-    const PAYMENT_METHODS = [
-      "QRIS (Semua E-Wallet & Bank)",
-      "DANA", "OVO", "GoPay", "BCA", "SeaBank", "Mandiri"
-    ];
-
-    const FALLBACK_VOUCHERS = {
-      HERO2000: { discount: 2000, minPurchase: 15000, label: "Diskon Rp 2.000 (Min. Rp 15.000)" },
-      PIXEL5000: { discount: 5000, minPurchase: 50000, label: "Diskon Rp 5.000 (Min. Rp 50.000)" }
-    };
-
-    const FALLBACK_PRODUCTS = [
-      { id: "pass-1", category: "Passes", name: "2x DROPS", price: 18000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "pass-2", category: "Passes", name: "VIP", price: 15000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "pass-3", category: "Passes", name: "MORE PET STORAGE", price: 14890, rarity: "Epic", delivery: "Via Gift" },
-      { id: "pass-4", category: "Passes", name: "BIGGER BAG", price: 14890, rarity: "Epic", delivery: "Via Gift" },
-      { id: "pass-5", category: "Passes", name: "2x SPEED", price: 14850, rarity: "Epic", delivery: "Via Gift" },
-      { id: "pass-6", category: "Passes", name: "INSTANT CREST ROLL", price: 8000, rarity: "Rare", delivery: "Via Gift" },
-      { id: "pass-7", category: "Passes", name: "SKIP SUMMON ANIMATION", price: 6900, rarity: "Rare", delivery: "Via Gift" },
-      { id: "bnd-1", category: "Bundles & Skins", name: "STARTER BUNDLE", price: 15000, rarity: "Rare", delivery: "Via Gift" },
-      { id: "bnd-2", category: "Bundles & Skins", name: "HERO BUNDLE", price: 25000, rarity: "Epic", delivery: "Via Gift" },
-      { id: "bnd-3", category: "Bundles & Skins", name: "TAMPEST BUNDLE", price: 35000, rarity: "Epic", delivery: "Via Gift" },
-      { id: "bnd-4", category: "Bundles & Skins", name: "LEGEND BUNDLE", price: 50000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "bnd-5", category: "Bundles & Skins", name: "ABYSSAL FROST SKIN BUNDLE", price: 65000, rarity: "Mythic", delivery: "Via Gift" },
-      { id: "skn-1", category: "Bundles & Skins", name: "FROST LIONESS", price: 18000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "skn-2", category: "Bundles & Skins", name: "FROST OVERLORD", price: 20000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "skn-3", category: "Bundles & Skins", name: "FROST UNION", price: 22000, rarity: "Legendary", delivery: "Via Gift" },
-      { id: "skn-4", category: "Bundles & Skins", name: "FROST DEVIL", price: 25000, rarity: "Mythic", delivery: "Via Gift" },
-      { id: "skn-5", category: "Bundles & Skins", name: "FROST DEPAIR", price: 25000, rarity: "Mythic", delivery: "Via Gift" },
-      { id: "skn-6", category: "Bundles & Skins", name: "WHITE CLOAK SKIN", price: 15000, rarity: "Epic", delivery: "Via Gift" },
-      { id: "hro-1", category: "Heroes", name: "Absolute Despair", price: 149999, rarity: "Mythic", delivery: "Via Trade" },
-      { id: "hro-2", category: "Heroes", name: "Soul King", price: 20000, rarity: "Mythic", delivery: "Via Trade" },
-      { id: "hro-3", category: "Heroes", name: "Number One Hero", price: 850, rarity: "Rare", delivery: "Via Trade" },
-      { id: "hro-4", category: "Heroes", name: "Final Moon Fang", price: 600, rarity: "Rare", delivery: "Via Trade" },
-      { id: "hro-5", category: "Heroes", name: "Crimson Lioness", price: 500, rarity: "Rare", delivery: "Via Trade" },
-      { id: "pet-1", category: "Pets & Eggs", name: "Ten Tails", price: 10000, rarity: "Mythic", delivery: "Via Trade" },
-      { id: "pet-2", category: "Pets & Eggs", name: "Nine Tail Chakra Fox", price: 7500, rarity: "Legendary", delivery: "Via Trade" },
-      { id: "pet-3", category: "Pets & Eggs", name: "Wish Dragon", price: 5000, rarity: "Legendary", delivery: "Via Trade" },
-      { id: "egg-1", category: "Pets & Eggs", name: "Beast Egg", price: 100, rarity: "Common", delivery: "Via Trade" },
-      { id: "egg-2", category: "Pets & Eggs", name: "Normal Egg", price: 100, rarity: "Common", delivery: "Via Trade" },
-      { id: "gr-1", category: "Gear", name: "Fused Devil Scythe", price: 5800, rarity: "Legendary", delivery: "Via Trade" },
-      { id: "gr-2", category: "Gear", name: "Gun Devil's Maw", price: 2999, rarity: "Epic", delivery: "Via Trade" },
-      { id: "gr-3", category: "Gear", name: "Staff of Seven Jewels", price: 2990, rarity: "Epic", delivery: "Via Trade" }
-    ];
-
-    let state = {
-      activeCategory: STORE_CONFIG.defaultCategory,
-      search: "",
-      products: [...FALLBACK_PRODUCTS],
-      vouchers: { ...FALLBACK_VOUCHERS },
-      cart: [],
-      appliedVoucher: ""
-    };
-
-    const fmt = (n) => "Rp " + Number(n || 0).toLocaleString("id-ID");
-
-    function parseCsvRows(csvText) {
-      const rows = [];
-      let row = [], cell = "", inQuotes = false;
-      for (let i = 0; i < csvText.length; i++) {
-        const ch = csvText[i], next = csvText[i + 1];
-        if (ch === '"' && inQuotes && next === '"') { cell += '"'; i++; }
-        else if (ch === '"') { inQuotes = !inQuotes; }
-        else if (ch === "," && !inQuotes) { row.push(cell.trim()); cell = ""; }
-        else if ((ch === "\n" || ch === "\r") && !inQuotes) {
-          if (ch === "\r" && next === "\n") i++;
-          row.push(cell.trim());
-          if (row.some((v) => v !== "")) rows.push(row);
-          row = []; cell = "";
-        } else { cell += ch; }
-      }
-      if (cell.length || row.length) { row.push(cell.trim()); if (row.some((v) => v !== "")) rows.push(row); }
-      if (!rows.length) return [];
-      const headers = rows[0].map((h) => h.toLowerCase().replace(/\s+/g, "_"));
-      return rows.slice(1).map((r) => {
-        const obj = {};
-        headers.forEach((h, idx) => { obj[h] = r[idx] ?? ""; });
-        return obj;
-      });
-    }
-
-    async function syncSheets() {
-      const statusEl = document.getElementById("syncStatus");
-      if (!STORE_CONFIG.googleSheetsCsvUrl) {
-        statusEl.textContent = "Katalog aktif: Data lokal bawaan (siap disambungkan ke Google Sheets CSV).";
-        return;
-      }
-      try {
-        const sep = STORE_CONFIG.googleSheetsCsvUrl.includes("?") ? "&" : "?";
-        const res = await fetch(`${STORE_CONFIG.googleSheetsCsvUrl}${sep}_t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const rows = parseCsvRows(await res.text());
-        const mapped = rows
-          .filter((r) => String(r.active || "TRUE").toUpperCase() !== "FALSE")
-          .map((r, i) => ({
-            id: r.id || `sheet-${i + 1}`,
-            category: r.category || "Passes",
-            name: r.name || "",
-            price: Number(String(r.price || "0").replace(/[^\d]/g, "")) || 0,
-            rarity: r.rarity || "Rare",
-            delivery: r.delivery || "Via Gift"
-          }))
-          .filter((p) => p.name && p.price > 0);
-        if (mapped.length) state.products = mapped;
-        statusEl.textContent = "Sinkronisasi Google Sheets CSV berhasil (" + new Date().toLocaleTimeString("id-ID") + ").";
-      } catch {
-        statusEl.textContent = "Gagal memuat CSV Sheets — menggunakan katalog cadangan lokal.";
-      }
-      renderProducts();
-    }
-
-    function renderTabs() {
-      const el = document.getElementById("categoryTabs");
-      el.innerHTML = CATEGORIES.map((cat) =>
-        `<button type="button" class="tab ${state.activeCategory === cat ? "active" : ""}" data-cat="${cat}">${cat}</button>`
-      ).join("");
-      el.querySelectorAll(".tab").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          state.activeCategory = btn.dataset.cat;
-          renderTabs();
-          renderProducts();
-        });
-      });
-    }
-
-    function renderProducts() {
-      const q = state.search.trim().toLowerCase();
-      const filtered = state.products.filter((p) => {
-        const matchCat = q ? true : p.category === state.activeCategory;
-        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
-        return matchCat && matchSearch;
-      });
-      const grid = document.getElementById("productGrid");
-      if (!filtered.length) {
-        grid.innerHTML = `<div class="meta">Tidak ada item yang cocok.</div>`;
-        return;
-      }
-      grid.innerHTML = filtered.map((p) => `
-        <article class="card" data-rarity="${p.rarity}">
-          <div>
-            <span class="rarity">${p.rarity}</span>
-            <div class="title">${p.name}</div>
-            <div class="meta">${p.category} • ${p.delivery}</div>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-            <span class="price">${fmt(p.price)}</span>
-            <button type="button" class="btn" onclick="addToCart('${p.id}')">+ Keranjang</button>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    window.addToCart = function(id) {
-      const prod = state.products.find((p) => p.id === id);
-      if (!prod) return;
-      const found = state.cart.find((c) => c.id === id);
-      if (found) found.qty += 1;
-      else state.cart.push({ ...prod, qty: 1 });
-      renderCart();
-    };
-
-    window.changeQty = function(id, delta) {
-      const item = state.cart.find((c) => c.id === id);
-      if (!item) return;
-      item.qty += delta;
-      if (item.qty <= 0) state.cart = state.cart.filter((c) => c.id !== id);
-      renderCart();
-    };
-
-    function calcTotals() {
-      const subtotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-      const v = state.vouchers[state.appliedVoucher];
-      let discount = 0;
-      let vMsg = "";
-      if (v) {
-        if (subtotal >= v.minPurchase) {
-          discount = Math.min(v.discount, subtotal);
-          vMsg = `Voucher ${state.appliedVoucher} aktif: ${v.label}`;
-        } else {
-          vMsg = `Minimal belanja untuk ${state.appliedVoucher} adalah ${fmt(v.minPurchase)}.`;
+    <!-- Schema.org JSON-LD (Google Rich Snippets) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Anime Pixel Legends Store",
+          "url": "https://yourdomain.com/",
+          "inLanguage": "id-ID",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://yourdomain.com/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Store",
+          "name": "Anime Pixel Legends Store",
+          "description": "Toko item, gamepass, heroes, pets, skins, dan gear Roblox Anime Pixel Legends termurah dan terpercaya Online 24/7.",
+          "url": "https://yourdomain.com/",
+          "image": "https://placehold.co/1200x630/0b081b/fbbf24?text=Anime+Pixel+Legends+Store",
+          "priceRange": "Rp 100 - Rp 149.999",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+          },
+          "makesOffer": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "IDR",
+            "lowPrice": "100",
+            "highPrice": "149999",
+            "offerCount": "44",
+            "availability": "https://schema.org/InStock"
+          }
         }
-      }
-      return { subtotal, discount, total: Math.max(0, subtotal - discount), vMsg };
+      ]
     }
+    </script>
 
-    function renderCart() {
-      const count = state.cart.reduce((s, i) => s + i.qty, 0);
-      document.getElementById("cartCount").textContent = count;
-      const list = document.getElementById("cartItems");
-      if (!state.cart.length) {
-        list.innerHTML = `<div class="meta">Keranjang masih kosong.</div>`;
-      } else {
-        list.innerHTML = state.cart.map((item) => `
-          <div class="cart-item">
-            <div>
-              <div style="font-weight:700;font-size:14px;">${item.name}</div>
-              <div class="meta">${fmt(item.price)} • ${item.delivery}</div>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Press Start 2P, Silkscreen, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        pixel: ['"Press Start 2P"', 'monospace'],
+                        silk: ['Silkscreen', 'monospace'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* =========================================================
+           RETRO 8-BIT / 16-BIT ANIME PIXEL LEGENDS RPG THEME
+           ========================================================= */
+        :root {
+            --bg-obsidian: #060412;
+            --bg-panel: #110d24;
+            --bg-panel-alt: #181233;
+            --pixel-line: #3b2d6b;
+            --mythic: #ff2e63;
+            --legendary: #fbbf24;
+            --epic: #a855f7;
+            --rare: #22d3ee;
+            --common: #10b981;
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            background-image:
+                linear-gradient(to right, rgba(99, 102, 241, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(99, 102, 241, 0.08) 1px, transparent 1px),
+                radial-gradient(circle at 15% 15%, rgba(168, 85, 247, 0.18), transparent 42%),
+                radial-gradient(circle at 85% 10%, rgba(255, 46, 99, 0.14), transparent 38%),
+                radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.10), transparent 45%);
+            background-size: 24px 24px, 24px 24px, 100% 100%, 100% 100%, 100% 100%;
+            image-rendering: pixelated;
+            overflow-x: hidden;
+        }
+
+        /* Subtle CRT Scanline Overlay (never blocks clicks) */
+        .crt-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background: repeating-linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0) 0px,
+                rgba(255, 255, 255, 0) 2px,
+                rgba(0, 0, 0, 0.12) 3px
+            );
+            opacity: 0.25;
+        }
+
+        /* Floating Pixel Energy Particles Layer (never blocks clicks) */
+        .pixel-particles {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .pixel-particle {
+            position: absolute;
+            bottom: -16px;
+            width: 4px;
+            height: 4px;
+            opacity: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 0; }
+            15% { opacity: 0.85; }
+            85% { opacity: 0.7; }
+            100% { transform: translateY(-108vh) scale(0.7); opacity: 0; }
+        }
+
+        /* Live Online 24/7 Radar Pulse */
+        @keyframes radarPulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.85); }
+            70% { transform: scale(1.08); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        @keyframes pixelBlink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0.35; }
+        }
+
+        .live-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: #10b981;
+            border: 1px solid #000;
+            animation: radarPulse 1.6s infinite, pixelBlink 1.2s steps(2, end) infinite;
+        }
+
+        .live-badge-glow {
+            box-shadow: 2px 2px 0 #000, 0 0 12px rgba(16, 185, 129, 0.35);
+        }
+
+        /* Seamless Live Ticker Bar */
+        .ticker-wrap {
+            overflow: hidden;
+            white-space: nowrap;
+            width: 100%;
+        }
+
+        .ticker-track {
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+            will-change: transform;
+            animation: tickerScroll 26s linear infinite;
+        }
+
+        .ticker-wrap:hover .ticker-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes tickerScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Hero Banner Decorative Floating Bob Animations */
+        @keyframes pixelBob {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+
+        .animate-bob-slow { animation: pixelBob 3s steps(4, end) infinite; }
+        .animate-bob-mid  { animation: pixelBob 2.3s steps(4, end) infinite 0.4s; }
+        .animate-bob-fast { animation: pixelBob 1.9s steps(4, end) infinite 0.8s; }
+
+        @keyframes pixelGlow {
+            0%, 100% { box-shadow: 5px 5px 0 #000, 0 0 0 2px #a855f7, 0 0 16px rgba(168, 85, 247, 0.35); }
+            50% { box-shadow: 5px 5px 0 #000, 0 0 0 2px #22d3ee, 0 0 20px rgba(34, 211, 238, 0.45); }
+        }
+
+        /* Tab Transition Fade-In */
+        @keyframes tabFadeIn {
+            0% { opacity: 0; transform: translateY(6px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-fade-in {
+            animation: tabFadeIn 0.22s ease-out;
+        }
+
+        /* Mythic & Legendary Card Shimmer Sweep */
+        @keyframes shimmerSweep {
+            0% { transform: translateX(-140%) skewX(-22deg); }
+            35%, 100% { transform: translateX(240%) skewX(-22deg); }
+        }
+
+        .has-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .has-shimmer::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            pointer-events: none;
+            background: linear-gradient(
+                90deg,
+                transparent 0%,
+                rgba(255, 255, 255, 0.14) 50%,
+                transparent 100%
+            );
+            animation: shimmerSweep 4.2s ease-in-out infinite;
+        }
+
+        /* Stepped Pixel-Art Borders & Hard Shadows */
+        .pixel-box {
+            border: 3px solid #3b2d6b;
+            box-shadow: 4px 4px 0 0 #000000;
+            border-radius: 2px;
+        }
+
+        .pixel-hero-banner {
+            background-color: #110d24;
+            background-image:
+                linear-gradient(135deg, rgba(168, 85, 247, 0.16) 0%, rgba(17, 13, 36, 0.96) 52%, rgba(255, 46, 99, 0.16) 100%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 2px, transparent 2px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 2px, transparent 2px);
+            background-size: 100% 100%, 16px 16px, 16px 16px;
+            animation: pixelGlow 4.5s ease-in-out infinite;
+            border-radius: 2px;
+        }
+
+        .pixel-btn {
+            border: 2px solid #000000;
+            box-shadow: 3px 3px 0 0 #000000;
+            border-radius: 2px;
+            transition: transform 0.08s steps(2, end), box-shadow 0.08s steps(2, end), background-color 0.15s ease;
+        }
+
+        .pixel-btn:hover {
+            transform: translate(-1px, -1px);
+            box-shadow: 4px 4px 0 0 #000000;
+        }
+
+        .pixel-btn:active {
+            transform: translateY(2px);
+            box-shadow: 1px 1px 0 0 #000000;
+        }
+
+        .pixel-card {
+            background-color: #110d24;
+            border-width: 3px;
+            border-style: solid;
+            box-shadow: 4px 4px 0 0 #000000;
+            border-radius: 2px;
+            transition: transform 0.12s steps(2, end), box-shadow 0.12s steps(2, end);
+        }
+
+        /* Rarity Border Styles & Glow on Hover */
+        .rarity-mythic { border-color: #ff2e63; }
+        .rarity-mythic:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 16px rgba(255, 46, 99, 0.45); }
+
+        .rarity-legendary { border-color: #fbbf24; }
+        .rarity-legendary:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 16px rgba(251, 191, 36, 0.4); }
+
+        .rarity-epic { border-color: #a855f7; }
+        .rarity-epic:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 14px rgba(168, 85, 247, 0.4); }
+
+        .rarity-rare { border-color: #22d3ee; }
+        .rarity-rare:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 14px rgba(34, 211, 238, 0.35); }
+
+        .rarity-common { border-color: #10b981; }
+        .rarity-common:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 12px rgba(16, 185, 129, 0.35); }
+
+        .pixel-input {
+            border: 2px solid #3b2d6b;
+            box-shadow: inset 2px 2px 0 0 #000000;
+            border-radius: 2px;
+            background-color: #09061a;
+        }
+
+        .pixel-input:focus {
+            border-color: #22d3ee;
+            outline: none;
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        .pixel-badge {
+            font-family: "Press Start 2P", monospace;
+            font-size: 8px;
+            line-height: 1;
+            padding: 5px 7px;
+            border: 2px solid #000;
+            box-shadow: 2px 2px 0 #000;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            border-radius: 1px;
+        }
+
+        /* Rock-solid Fixed Live Chat Widget (no drag conflicts) */
+        #chatWidget {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 99999;
+            pointer-events: auto;
+        }
+
+        #chatPopup {
+            z-index: 99999;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body class="text-slate-100 font-sans min-h-screen flex flex-col antialiased selection:bg-fuchsia-500/40 selection:text-white">
+
+    <!-- Light CRT Scanline Overlay -->
+    <div class="crt-overlay" aria-hidden="true"></div>
+
+    <!-- Floating Pixel Energy Particles Background -->
+    <div id="pixelParticles" class="pixel-particles" aria-hidden="true"></div>
+
+    <!-- ======================== LIVE STATUS TICKER BAR ======================== -->
+    <div class="relative z-40 bg-[#071a14] border-b-2 border-[#10b981] text-[#6ee7b7] py-1.5 ticker-wrap" aria-label="Status toko">
+        <div class="ticker-track font-silk text-[11px] font-bold tracking-wide">
+            <span class="inline-flex items-center gap-2"><span class="live-dot"></span> ⚡ STATUS: ONLINE 24/7 • Rata-rata Pengiriman 1-5 Menit • Trade &amp; Gift In-Game</span>
+            <span class="text-[#fbbf24]">★ PROMO VOUCHER: HERO2000 (-Rp 2.000) &amp; PIXEL5000 (-Rp 5.000)</span>
+            <span class="text-[#22d3ee]">⚔ Pembayaran Lengkap: QRIS • DANA • OVO • GoPay • BCA • SeaBank • Mandiri</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="inline-flex items-center gap-2"><span class="live-dot"></span> ⚡ STATUS: ONLINE 24/7 • Rata-rata Pengiriman 1-5 Menit • Trade &amp; Gift In-Game</span>
+            <span class="text-[#fbbf24]">★ PROMO VOUCHER: HERO2000 (-Rp 2.000) &amp; PIXEL5000 (-Rp 5.000)</span>
+            <span class="text-[#22d3ee]">⚔ Pembayaran Lengkap: QRIS • DANA • OVO • GoPay • BCA • SeaBank • Mandiri</span>
+        </div>
+    </div>
+
+    <!-- ======================== HEADER ======================== -->
+    <header class="sticky top-0 z-40 bg-[#0b081b]/95 border-b-[3px] border-[#3b2d6b] shadow-[0_4px_0_#000]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2.5">
+                <!-- Pixel Logo & Brand -->
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-11 h-11 bg-gradient-to-br from-[#ff2e63] via-[#a855f7] to-[#22d3ee] border-[3px] border-black shadow-[3px_3px_0_#000] flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-gamepad text-white text-xl drop-shadow-[2px_2px_0_#000]"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <h1 class="font-pixel text-[10px] sm:text-xs md:text-sm text-white leading-snug tracking-wide truncate drop-shadow-[2px_2px_0_#000]">
+                            ANIME PIXEL <span class="text-[#fbbf24]">LEGENDS</span>
+                        </h1>
+                        <div class="flex items-center gap-2 mt-0.5 flex-wrap">
+                            <span class="font-silk text-[10px] sm:text-xs text-[#22d3ee]">[ RPG SHOP ]</span>
+                            <span class="live-badge-glow inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#06241a] border-2 border-[#10b981] font-silk text-[9px] sm:text-[10px] text-[#34d399] font-bold">
+                                <span class="live-dot"></span> ONLINE 24/7 • FAST RESPOND
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Trigger Button -->
+                <button id="openCartBtn" type="button" class="pixel-btn flex items-center gap-2.5 px-3.5 py-2.5 bg-[#1b143b] hover:bg-[#271d52] text-white cursor-pointer shrink-0">
+                    <i class="fa-solid fa-cart-shopping text-[#fbbf24] text-sm"></i>
+                    <span class="hidden sm:inline font-silk text-xs font-bold tracking-wide">BAG</span>
+                    <span id="cartBadge" class="inline-flex items-center justify-center min-w-[24px] h-[22px] px-1.5 font-pixel text-[9px] bg-[#ff2e63] text-white border-2 border-black shadow-[1px_1px_0_#000]">0</span>
+                </button>
             </div>
-            <div style="display:flex;align-items:center;gap:6px;">
-              <button type="button" class="btn btn-ghost" onclick="changeQty('${item.id}', -1)">-</button>
-              <span>${item.qty}</span>
-              <button type="button" class="btn btn-ghost" onclick="changeQty('${item.id}', 1)">+</button>
+
+            <!-- Live Search Bar -->
+            <div class="relative w-full">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[#a855f7] text-sm"></i>
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Cari gamepass, bundle, hero, pet, egg, gear..."
+                    class="pixel-input w-full pl-10 pr-10 py-2.5 text-sm text-white placeholder-slate-500 font-medium"
+                    autocomplete="off"
+                >
+                <button id="clearSearchBtn" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#ff2e63] cursor-pointer" aria-label="Hapus pencarian">
+                    <i class="fa-solid fa-square-xmark text-base"></i>
+                </button>
             </div>
-          </div>
-        `).join("");
-      }
-      const { subtotal, discount, total, vMsg } = calcTotals();
-      document.getElementById("subtotalText").textContent = fmt(subtotal);
-      document.getElementById("discountText").textContent = "- " + fmt(discount);
-      document.getElementById("totalText").textContent = fmt(total);
-      document.getElementById("voucherMsg").textContent = vMsg;
-    }
+        </div>
+    </header>
 
-    function buildOrderMessage() {
-      const username = document.getElementById("robloxUsername").value.trim();
-      if (!state.cart.length) return alert("Keranjang masih kosong.");
-      if (!username) return alert("Masukkan @username Roblox Anda terlebih dahulu.");
-      const payment = document.getElementById("paymentMethod").value;
-      const { subtotal, discount, total } = calcTotals();
-      const itemsText = state.cart.map((i) => `- ${i.name} x${i.qty} (${fmt(i.price * i.qty)})`).join("\n");
-      return [
-        `Halo Admin ${STORE_CONFIG.storeName}, saya mau order:`,
-        `Username: ${username}`,
-        `Pembayaran: ${payment}`,
-        itemsText,
-        `Subtotal: ${fmt(subtotal)}`,
-        `Diskon: ${fmt(discount)}`,
-        `Total: ${fmt(total)}`
-      ].join("\n");
-    }
+    <!-- ======================== MAIN CONTENT ======================== -->
+    <main class="relative z-10 flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-5">
 
-    // Init
-    document.getElementById("paymentMethod").innerHTML = PAYMENT_METHODS.map((m) => `<option value="${m}">${m}</option>`).join("");
-    document.getElementById("popupWaLink").href = `https://wa.me/${STORE_CONFIG.whatsappNumber}`;
-    document.getElementById("popupTgLink").href = `https://t.me/${STORE_CONFIG.telegramUsername}`;
+        <!-- Pixel-Styled RPG Hero Banner with Floating Pixel-Art Mascots -->
+        <section class="pixel-hero-banner p-4 sm:p-6 relative overflow-hidden">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5 relative z-10">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="live-badge-glow inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#06241a] border-2 border-[#10b981] font-pixel text-[8px] text-[#34d399]">
+                            <span class="live-dot"></span> ONLINE 24/7 • FAST RESPOND
+                        </span>
+                        <span class="pixel-badge bg-[#ff2e63] text-white">★ ROBLOX RPG SHOP</span>
+                    </div>
+                    <h2 class="font-pixel text-sm sm:text-lg text-white leading-relaxed drop-shadow-[2px_2px_0_#000]">
+                        UPGRADE <span class="text-[#22d3ee]">HERO</span> &amp; <span class="text-[#fbbf24]">GEAR</span> KAMU!
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
+                        Toko item &amp; gamepass <strong class="text-white">Anime Pixel Legends</strong> terpercaya. Pengiriman cepat via <strong class="text-[#34d399]">Gift / Trade In-Game</strong>. Gunakan voucher
+                        <span class="font-silk text-[#22d3ee] font-bold">HERO2000</span> atau
+                        <span class="font-silk text-[#fbbf24] font-bold">PIXEL5000</span> saat checkout!
+                    </p>
+                    <!-- Quick Jump Buttons -->
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <button type="button" data-jump="Passes" class="jump-tab-btn pixel-btn px-3 py-2 bg-[#fbbf24] hover:bg-[#fcd34d] text-black font-pixel text-[9px] cursor-pointer">
+                            PASSES
+                        </button>
+                        <button type="button" data-jump="Heroes" class="jump-tab-btn pixel-btn px-3 py-2 bg-[#ff2e63] hover:bg-[#ff4d79] text-white font-pixel text-[9px] cursor-pointer">
+                            HEROES
+                        </button>
+                        <button type="button" data-jump="Pets & Eggs" class="jump-tab-btn pixel-btn px-3 py-2 bg-[#22d3ee] hover:bg-[#67e8f9] text-black font-pixel text-[9px] cursor-pointer">
+                            PETS
+                        </button>
+                        <button type="button" data-jump="Gear" class="jump-tab-btn pixel-btn px-3 py-2 bg-[#a855f7] hover:bg-[#c084fc] text-white font-pixel text-[9px] cursor-pointer">
+                            GEAR
+                        </button>
+                    </div>
+                </div>
 
-    document.getElementById("searchInput").addEventListener("input", (e) => { state.search = e.target.value; renderProducts(); });
-    document.getElementById("openCartBtn").addEventListener("click", () => document.getElementById("cartBackdrop").classList.add("open"));
-    document.getElementById("closeCartBtn").addEventListener("click", () => document.getElementById("cartBackdrop").classList.remove("open"));
-    document.getElementById("cartBackdrop").addEventListener("click", (e) => { if (e.target.id === "cartBackdrop") e.currentTarget.classList.remove("open"); });
+                <!-- Animated Pixel-Art SVG Decorative Mascots -->
+                <div class="hidden md:flex items-center justify-center gap-4 pr-2 shrink-0" aria-hidden="true">
+                    <!-- Pixel Sword SVG -->
+                    <div class="animate-bob-slow w-14 h-14 bg-[#09061a] border-[3px] border-[#22d3ee] shadow-[4px_4px_0_#000] flex items-center justify-center">
+                        <svg viewBox="0 0 16 16" class="w-9 h-9" style="image-rendering: pixelated;">
+                            <rect x="12" y="1" width="3" height="3" fill="#22d3ee"/>
+                            <rect x="10" y="3" width="3" height="3" fill="#67e8f9"/>
+                            <rect x="8" y="5" width="3" height="3" fill="#22d3ee"/>
+                            <rect x="6" y="7" width="3" height="3" fill="#e2e8f0"/>
+                            <rect x="3" y="8" width="5" height="2" fill="#fbbf24"/>
+                            <rect x="6" y="10" width="2" height="3" fill="#fbbf24"/>
+                            <rect x="2" y="12" width="3" height="3" fill="#a855f7"/>
+                        </svg>
+                    </div>
+                    <!-- Pixel Crown SVG -->
+                    <div class="animate-bob-mid w-16 h-16 bg-[#09061a] border-[3px] border-[#fbbf24] shadow-[4px_4px_0_#000] flex items-center justify-center -mt-4">
+                        <svg viewBox="0 0 16 16" class="w-10 h-10" style="image-rendering: pixelated;">
+                            <rect x="2" y="11" width="12" height="3" fill="#fbbf24"/>
+                            <rect x="2" y="6" width="2" height="5" fill="#fbbf24"/>
+                            <rect x="7" y="4" width="2" height="7" fill="#fde047"/>
+                            <rect x="12" y="6" width="2" height="5" fill="#fbbf24"/>
+                            <rect x="4" y="8" width="3" height="3" fill="#f59e0b"/>
+                            <rect x="9" y="8" width="3" height="3" fill="#f59e0b"/>
+                            <rect x="7" y="11" width="2" height="2" fill="#ff2e63"/>
+                        </svg>
+                    </div>
+                    <!-- Pixel Gem SVG -->
+                    <div class="animate-bob-fast w-14 h-14 bg-[#09061a] border-[3px] border-[#ff2e63] shadow-[4px_4px_0_#000] flex items-center justify-center mt-2">
+                        <svg viewBox="0 0 16 16" class="w-9 h-9" style="image-rendering: pixelated;">
+                            <rect x="5" y="2" width="6" height="2" fill="#ff8fab"/>
+                            <rect x="3" y="4" width="10" height="3" fill="#ff2e63"/>
+                            <rect x="5" y="4" width="3" height="2" fill="#fff"/>
+                            <rect x="4" y="7" width="8" height="3" fill="#e11d48"/>
+                            <rect x="6" y="10" width="4" height="3" fill="#be123c"/>
+                            <rect x="7" y="13" width="2" height="2" fill="#881337"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    document.getElementById("applyVoucherBtn").addEventListener("click", () => {
-      const code = document.getElementById("voucherInput").value.trim().toUpperCase();
-      if (!code) { state.appliedVoucher = ""; renderCart(); return; }
-      if (!state.vouchers[code]) {
-        document.getElementById("voucherMsg").textContent = "Kode voucher tidak ditemukan.";
-        return;
-      }
-      state.appliedVoucher = code;
-      renderCart();
-    });
+        <!-- Category Tabs -->
+        <nav aria-label="Kategori Produk">
+            <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1.5">
+                <!-- Dirender oleh JS -->
+            </div>
+        </nav>
 
-    document.getElementById("checkoutWaBtn").addEventListener("click", () => {
-      const msg = buildOrderMessage();
-      if (!msg) return;
-      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
-    });
+        <!-- Catalog Info & Rarity Legend -->
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <p id="catalogCountText" class="font-silk text-[#fbbf24]">Memuat katalog...</p>
+            <div class="flex flex-wrap items-center gap-2 text-[10px] font-silk">
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#ff2e63] border border-black"></span> MYTHIC</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#fbbf24] border border-black"></span> LEGEND</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#a855f7] border border-black"></span> EPIC</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#22d3ee] border border-black"></span> RARE</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#10b981] border border-black"></span> PASS/EGG</span>
+                <span id="sheetSyncBadge" class="hidden inline-flex items-center gap-1 text-[#10b981]">
+                    <i class="fa-solid fa-cloud-arrow-down"></i> LIVE CSV
+                </span>
+            </div>
+        </div>
 
-    document.getElementById("checkoutTgBtn").addEventListener("click", () => {
-      const msg = buildOrderMessage();
-      if (!msg) return;
-      window.open(`https://t.me/${STORE_CONFIG.telegramUsername}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
-    });
+        <!-- Product Grid -->
+        <section aria-label="Katalog Produk">
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Dirender oleh JS -->
+            </div>
 
-    document.getElementById("toggleChatBtn").addEventListener("click", () => document.getElementById("chatPopup").classList.toggle("open"));
-    document.getElementById("closeChatBtn").addEventListener("click", () => document.getElementById("chatPopup").classList.remove("open"));
+            <!-- Empty State -->
+            <div id="emptyState" class="hidden pixel-box bg-[#110d24] text-center py-14 px-4">
+                <i class="fa-solid fa-ghost text-4xl text-[#a855f7] mb-3"></i>
+                <p class="font-pixel text-xs text-white mb-2">ITEM TIDAK DITEMUKAN</p>
+                <p class="text-xs text-slate-400">Coba kata kunci lain atau pilih tab kategori yang berbeda.</p>
+            </div>
+        </section>
+    </main>
 
-    renderTabs();
-    renderProducts();
-    renderCart();
-    syncSheets();
-    if (STORE_CONFIG.googleSheetsCsvUrl && STORE_CONFIG.autoRefreshSeconds > 0) {
-      setInterval(syncSheets, STORE_CONFIG.autoRefreshSeconds * 1000);
-    }
-  </script>
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="relative z-10 border-t-[3px] border-[#3b2d6b] bg-[#0b081b] mt-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+            <p class="font-silk text-[11px]">&copy; <span id="currentYear"></span> ANIME PIXEL LEGENDS STORE. Unofficial Roblox Fan Shop.</p>
+            <div class="flex items-center gap-4 font-silk text-[11px]">
+                <span class="inline-flex items-center gap-1.5 text-[#10b981]"><span class="live-dot"></span> ONLINE 24/7 • FAST RESPOND</span>
+                <span class="text-[#fbbf24]"><i class="fa-solid fa-bolt mr-1"></i>PROSES CEPAT</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================== MOBILE FLOATING CART BAR ======================== -->
+    <div id="mobileCartBar" class="hidden fixed bottom-5 left-4 right-24 z-30 sm:hidden">
+        <button id="mobileCartOpenBtn" type="button" class="pixel-btn w-full flex items-center justify-between px-4 py-3 bg-[#a855f7] text-white font-silk text-xs font-bold cursor-pointer">
+            <span id="mobileCartCount" class="px-2 py-0.5 bg-black text-[#fbbf24] border border-black">0 ITEM</span>
+            <span id="mobileCartTotal" class="text-sm font-extrabold">Rp 0</span>
+        </button>
+    </div>
+
+    <!-- ======================== SLIDE-OVER SHOPPING CART DRAWER ======================== -->
+    <div id="cartOverlay" class="hidden fixed inset-0 z-50 bg-black/80">
+        <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-[#110d24] border-l-[4px] border-[#a855f7] shadow-[-6px_0_0_#000] flex flex-col transform translate-x-full transition-transform duration-200 ease-out">
+
+            <!-- Drawer Header -->
+            <div class="px-5 py-4 border-b-[3px] border-[#3b2d6b] flex items-center justify-between bg-[#0b081b]">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-box-open text-[#fbbf24]"></i>
+                    <h2 class="font-pixel text-[11px] text-white">INVENTORY &amp; CHECKOUT</h2>
+                </div>
+                <button id="closeCartBtn" type="button" class="pixel-btn w-9 h-9 bg-[#ff2e63] hover:bg-[#ff4d79] text-white flex items-center justify-center cursor-pointer" aria-label="Tutup keranjang">
+                    <i class="fa-solid fa-xmark text-base"></i>
+                </button>
+            </div>
+
+            <!-- Drawer Scrollable Body -->
+            <div class="flex-1 overflow-y-auto p-5 space-y-5">
+
+                <!-- Item List -->
+                <div>
+                    <div class="flex items-center justify-between mb-2.5">
+                        <h3 class="font-silk text-xs uppercase text-[#22d3ee]">Daftar Item</h3>
+                        <button id="clearCartBtn" type="button" class="hidden text-xs font-silk text-[#ff2e63] hover:underline cursor-pointer">
+                            KOSONGKAN
+                        </button>
+                    </div>
+                    <div id="cartItemsList" class="space-y-2.5"></div>
+                    <div id="cartEmptyMsg" class="py-10 text-center bg-[#09061a] border-2 border-dashed border-[#3b2d6b]">
+                        <i class="fa-solid fa-box-open text-3xl text-[#3b2d6b] mb-2"></i>
+                        <p class="font-pixel text-[10px] text-slate-300 mb-1">BAG MASIH KOSONG</p>
+                        <p class="text-xs text-slate-500">Pilih item dari katalog untuk mulai order.</p>
+                    </div>
+                </div>
+
+                <!-- Checkout Form -->
+                <div id="checkoutFormSection" class="hidden space-y-5 pt-4 border-t-[3px] border-[#3b2d6b]">
+
+                    <!-- Roblox Username -->
+                    <div>
+                        <label for="robloxUsername" class="block font-silk text-xs text-white mb-1.5">
+                            Username Roblox (@username) <span class="text-[#ff2e63]">*</span>
+                        </label>
+                        <div class="relative">
+                            <i class="fa-solid fa-at absolute left-3.5 top-1/2 -translate-y-1/2 text-[#fbbf24] text-sm"></i>
+                            <input id="robloxUsername" type="text" placeholder="Contoh: @PixelHeroID" class="pixel-input w-full pl-9 pr-4 py-2.5 text-sm text-white placeholder-slate-500">
+                        </div>
+                        <p class="mt-2 p-2.5 bg-[#09061a] border-2 border-[#22d3ee] text-[11px] text-[#67e8f9] leading-snug">
+                            <i class="fa-solid fa-circle-info mr-1"></i>Pengiriman via <strong>Gift / Trade In-Game</strong>. Pastikan @username benar &amp; akun dapat menerima trade/gift.
+                        </p>
+                        <p id="usernameError" class="hidden text-xs font-silk text-[#ff2e63] mt-1.5">
+                            <i class="fa-solid fa-triangle-exclamation mr-1"></i>Username Roblox wajib diisi!
+                        </p>
+                    </div>
+
+                    <!-- Promo Voucher -->
+                    <div class="space-y-2">
+                        <label for="voucherInput" class="block font-silk text-xs text-white">
+                            Kode Voucher Promo
+                        </label>
+                        <div class="flex gap-2">
+                            <input id="voucherInput" type="text" placeholder="HERO2000 / PIXEL5000" class="pixel-input flex-1 px-3 py-2.5 text-sm text-white uppercase placeholder:normal-case placeholder-slate-500">
+                            <button id="applyVoucherBtn" type="button" class="pixel-btn px-4 py-2.5 bg-[#fbbf24] hover:bg-[#fcd34d] text-black font-pixel text-[9px] cursor-pointer shrink-0">
+                                PAKAI
+                            </button>
+                        </div>
+                        <div id="voucherFeedback" class="hidden text-xs px-3 py-2 flex items-center justify-between gap-2 border-2 border-black shadow-[2px_2px_0_#000]">
+                            <span id="voucherFeedbackText"></span>
+                            <button id="removeVoucherBtn" type="button" class="hidden underline text-[#ff2e63] font-bold cursor-pointer shrink-0">Hapus</button>
+                        </div>
+                        <p class="text-[11px] text-slate-400 font-silk leading-relaxed">
+                            <span class="text-[#22d3ee]">HERO2000</span> (-Rp 2.000, min Rp 15.000)<br>
+                            <span class="text-[#fbbf24]">PIXEL5000</span> (-Rp 5.000, min Rp 50.000)
+                        </p>
+                    </div>
+
+                    <!-- Payment Method Selector -->
+                    <div class="space-y-2">
+                        <h3 class="font-silk text-xs text-white">Metode Pembayaran</h3>
+                        <div id="paymentMethodsGrid" class="grid grid-cols-2 gap-2"></div>
+                    </div>
+
+                    <!-- Price Summary -->
+                    <div class="bg-[#09061a] border-[3px] border-[#3b2d6b] p-4 space-y-2 text-sm shadow-[3px_3px_0_#000]">
+                        <div class="flex justify-between text-slate-300 font-medium">
+                            <span>Subtotal</span>
+                            <span id="summarySubtotal" class="font-silk">Rp 0</span>
+                        </div>
+                        <div id="summaryDiscountRow" class="hidden flex justify-between text-[#10b981] font-medium">
+                            <span id="summaryDiscountLabel">Diskon</span>
+                            <span id="summaryDiscount" class="font-silk">- Rp 0</span>
+                        </div>
+                        <div class="border-t-2 border-dashed border-[#3b2d6b] pt-2.5 mt-1 flex justify-between items-center">
+                            <span class="font-pixel text-[10px] text-white">TOTAL</span>
+                            <span id="summaryTotal" class="font-silk text-lg font-bold text-[#fbbf24]">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Checkout Actions -->
+            <div id="checkoutActions" class="hidden p-4 border-t-[3px] border-[#3b2d6b] bg-[#0b081b] space-y-2.5">
+                <button id="checkoutWaBtn" type="button" class="pixel-btn w-full py-3 px-4 bg-[#10b981] hover:bg-[#34d399] text-black font-pixel text-[10px] flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-brands fa-whatsapp text-base"></i> CHECKOUT WHATSAPP
+                </button>
+                <button id="checkoutTgBtn" type="button" class="pixel-btn w-full py-3 px-4 bg-[#22d3ee] hover:bg-[#67e8f9] text-black font-pixel text-[10px] flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-brands fa-telegram text-base"></i> CHECKOUT TELEGRAM
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ======================== FIXED LIVE CHAT WIDGET (ROCK SOLID) ======================== -->
+    <div id="chatWidget" class="flex flex-col items-end gap-2.5">
+        <div id="chatPopup" class="hidden w-64 bg-[#110d24] border-[3px] border-[#10b981] shadow-[4px_4px_0_#000] p-3 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2 pb-2 border-b-2 border-dashed border-[#3b2d6b]">
+                <span class="font-silk text-[10px] text-[#34d399] font-bold inline-flex items-center gap-1.5">
+                    <span class="live-dot"></span> ONLINE 24/7 • FAST RESPOND
+                </span>
+                <button id="chatCloseBtn" type="button" aria-label="Tutup live chat" class="pixel-btn w-6 h-6 bg-[#ff2e63] hover:bg-[#ff4d79] text-white text-xs flex items-center justify-center cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-snug">
+                Butuh bantuan order, cek stok, atau tanya harga? Hubungi admin langsung:
+            </p>
+            <a id="floatWaLink" href="#" target="_blank" rel="noopener noreferrer" class="pixel-btn flex items-center justify-center gap-2 px-3 py-2 bg-[#10b981] hover:bg-[#34d399] text-black font-silk text-xs font-bold">
+                <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Admin
+            </a>
+            <a id="floatTgLink" href="#" target="_blank" rel="noopener noreferrer" class="pixel-btn flex items-center justify-center gap-2 px-3 py-2 bg-[#22d3ee] hover:bg-[#67e8f9] text-black font-silk text-xs font-bold">
+                <i class="fa-brands fa-telegram text-base"></i> Telegram Admin
+            </a>
+        </div>
+        <button id="chatToggleBtn" type="button" aria-label="Buka atau tutup live chat" class="relative pixel-btn w-14 h-14 bg-[#a855f7] hover:bg-[#c084fc] text-white flex items-center justify-center cursor-pointer">
+            <span class="absolute -top-1.5 -right-1.5 live-dot"></span>
+            <i id="chatToggleIcon" class="fa-solid fa-headset text-xl"></i>
+        </button>
+    </div>
+
+    <!-- ======================== TOAST CONTAINER ======================== -->
+    <div id="toastContainer" class="fixed top-20 right-4 z-[99990] flex flex-col gap-2 pointer-events-none max-w-xs w-full"></div>
+
+    <!-- ======================== APPLICATION SCRIPT ======================== -->
+    <script>
+        // =========================================================================
+        // KONFIGURASI TOKO (Ubah nomor WA, Telegram & CSV di sini)
+        // =========================================================================
+        const STORE_CONFIG = {
+            storeName: "Anime Pixel Legends Store",
+            whatsappNumber: "6281234567890", // Format internasional tanpa +
+            telegramUsername: "animepixellegends_admin", // Tanpa @
+            googleSheetsCsvUrl: "", // Opsional: link CSV publik Google Sheets
+            autoRefreshSeconds: 60 // Interval auto-refresh katalog CSV (detik)
+        };
+
+        const VOUCHERS = {
+            HERO2000: { discount: 2000, minPurchase: 15000, label: "Diskon HERO2000" },
+            PIXEL5000: { discount: 5000, minPurchase: 50000, label: "Diskon PIXEL5000" }
+        };
+
+        const PAYMENT_METHODS = [
+            { id: "QRIS", label: "QRIS (Semua E-Wallet)", icon: "fa-qrcode" },
+            { id: "DANA", label: "DANA", icon: "fa-wallet" },
+            { id: "OVO", label: "OVO", icon: "fa-wallet" },
+            { id: "GoPay", label: "GoPay", icon: "fa-wallet" },
+            { id: "BCA", label: "Transfer BCA", icon: "fa-building-columns" },
+            { id: "SeaBank", label: "SeaBank", icon: "fa-building-columns" },
+            { id: "Mandiri", label: "Mandiri", icon: "fa-building-columns" }
+        ];
+
+        const CATEGORIES = [
+            { id: "Passes", label: "Passes", icon: "fa-ticket" },
+            { id: "Bundles & Skins", label: "Bundles & Skins", icon: "fa-box-open" },
+            { id: "Heroes", label: "Heroes", icon: "fa-user-ninja" },
+            { id: "Pets & Eggs", label: "Pets & Eggs", icon: "fa-paw" },
+            { id: "Gear", label: "Gear", icon: "fa-khanda" }
+        ];
+
+        let PRODUCTS = [
+            // ---- PASSES ----
+            { id: "pass-1", name: "INSTANT CREST ROLL", category: "Passes", price: 8000, rarity: "rare", badge: "PASS", desc: "Skip animasi roll crest secara instan.", icon: "fa-bolt" },
+            { id: "pass-2", name: "2x DROPS", category: "Passes", price: 18000, rarity: "legendary", badge: "BEST SELLER", desc: "Gandakan drop item & material di setiap stage.", icon: "fa-gem" },
+            { id: "pass-3", name: "VIP", category: "Passes", price: 15000, rarity: "epic", badge: "POPULER", desc: "Tag VIP eksklusif & bonus reward harian.", icon: "fa-crown" },
+            { id: "pass-4", name: "MORE PET STORAGE", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Perbesar kapasitas penyimpanan pet.", icon: "fa-paw" },
+            { id: "pass-5", name: "BIGGER BAG", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Tambah slot inventory hero & gear.", icon: "fa-bag-shopping" },
+            { id: "pass-6", name: "2x SPEED", category: "Passes", price: 14850, rarity: "rare", badge: "PASS", desc: "Tingkatkan kecepatan bertarung & grinding 2x.", icon: "fa-forward-fast" },
+            { id: "pass-7", name: "SKIP SUMMON ANIMATION", category: "Passes", price: 6900, rarity: "common", badge: "MURAH", desc: "Gacha & summon hero jauh lebih cepat.", icon: "fa-wand-sparkles" },
+
+            // ---- BUNDLES & SKINS ----
+            { id: "bnd-1", name: "STARTER BUNDLE", category: "Bundles & Skins", price: 12000, rarity: "common", badge: "BUNDLE", desc: "Paket pemula lengkap untuk push stage awal.", icon: "fa-gift" },
+            { id: "bnd-2", name: "HERO BUNDLE", category: "Bundles & Skins", price: 25000, rarity: "rare", badge: "BUNDLE", desc: "Paket hemat berisi hero & resource upgrade.", icon: "fa-shield-halved" },
+            { id: "bnd-3", name: "TAMPEST BUNDLE", category: "Bundles & Skins", price: 35000, rarity: "epic", badge: "HOT", desc: "Bundle bertema Tempest dengan item langka.", icon: "fa-wind" },
+            { id: "bnd-4", name: "LEGEND BUNDLE", category: "Bundles & Skins", price: 55000, rarity: "legendary", badge: "TOP", desc: "Paket sultan dengan hadiah tier Legendary.", icon: "fa-crown" },
+            { id: "bnd-5", name: "ABYSSAL FROST SKIN BUNDLE", category: "Bundles & Skins", price: 45000, rarity: "mythic", badge: "LIMITED", desc: "Koleksi lengkap skin bertema Abyssal Frost.", icon: "fa-snowflake" },
+            { id: "skn-1", name: "FROST LIONESS", category: "Bundles & Skins", price: 15000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Lioness efek es eksklusif.", icon: "fa-icicles" },
+            { id: "skn-2", name: "FROST OVERLORD", category: "Bundles & Skins", price: 22000, rarity: "legendary", badge: "SKIN", desc: "Skin Frost Overlord aura penguasa es.", icon: "fa-icicles" },
+            { id: "skn-3", name: "FROST UNION", category: "Bundles & Skins", price: 20000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Union dengan efek kristal biru.", icon: "fa-snowflake" },
+            { id: "skn-4", name: "FROST DEVIL", category: "Bundles & Skins", price: 20000, rarity: "mythic", badge: "SKIN", desc: "Skin Frost Devil varian iblis beku.", icon: "fa-fire-flame-curved" },
+            { id: "skn-5", name: "FROST DEPAIR", category: "Bundles & Skins", price: 25000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Depair aura gelap elegan.", icon: "fa-moon" },
+            { id: "skn-6", name: "WHITE CLOAK SKIN", category: "Bundles & Skins", price: 12000, rarity: "rare", badge: "SKIN", desc: "Skin jubah putih klasik anime.", icon: "fa-shirt" },
+
+            // ---- HEROES ----
+            { id: "hero-1", name: "Soul King", category: "Heroes", price: 20000, rarity: "mythic", badge: "MYTHIC", desc: "Hero DPS top-tier dengan serangan area luas.", icon: "fa-skull" },
+            { id: "hero-2", name: "Number One Hero", category: "Heroes", price: 850, rarity: "legendary", badge: "LEGEND", desc: "Fighter kuat dengan skill hantaman super.", icon: "fa-fist-raised" },
+            { id: "hero-3", name: "Final Moon Fang", category: "Heroes", price: 600, rarity: "mythic", badge: "MYTHIC", desc: "Pendekar pedang dengan kombo sabit bulan.", icon: "fa-moon" },
+            { id: "hero-4", name: "Crimson Lioness", category: "Heroes", price: 550, rarity: "legendary", badge: "LEGEND", desc: "Attacker berelemen api dengan attack speed tinggi.", icon: "fa-fire" },
+            { id: "hero-5", name: "Absolute Despair", category: "Heroes", price: 149999, rarity: "mythic", badge: "MYTHIC", desc: "Unit burst damage tertinggi untuk raid & boss.", icon: "fa-burst" },
+            { id: "hero-6", name: "Contract Queen", category: "Heroes", price: 12000, rarity: "legendary", badge: "LEGEND", desc: "Support/DPS serba bisa dengan skill kontrol.", icon: "fa-crown" },
+            { id: "hero-7", name: "Masked Ninja", category: "Heroes", price: 4500, rarity: "epic", badge: "EPIC", desc: "Ninja cepat dengan kritikal mematikan.", icon: "fa-user-ninja" },
+            { id: "hero-8", name: "Scout Rebel", category: "Heroes", price: 3500, rarity: "epic", badge: "EPIC", desc: "Unit mobilitas tinggi untuk clear wave cepat.", icon: "fa-feather-pointed" },
+            { id: "hero-9", name: "Ashen Knight Commander", category: "Heroes", price: 8000, rarity: "legendary", badge: "LEGEND", desc: "Komandan ksatria dengan serangan tebas berat.", icon: "fa-shield-halved" },
+            { id: "hero-10", name: "Tempest Slime", category: "Heroes", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Unit adaptif serba guna favorit meta.", icon: "fa-droplet" },
+
+            // ---- PETS & EGGS ----
+            { id: "pet-1", name: "Ten Tails", category: "Pets & Eggs", price: 10000, rarity: "mythic", badge: "MYTHIC", desc: "Pet terkuat dengan multiplier damage raksasa.", icon: "fa-dragon" },
+            { id: "pet-2", name: "Wish Dragon", category: "Pets & Eggs", price: 8500, rarity: "mythic", badge: "MYTHIC", desc: "Naga pengabul harapan, boost stat luar biasa.", icon: "fa-wand-sparkles" },
+            { id: "pet-3", name: "Nine Tail Chakra Fox", category: "Pets & Eggs", price: 5000, rarity: "legendary", badge: "LEGEND", desc: "Rubah ekor sembilan dengan aura chakra.", icon: "fa-fire" },
+            { id: "pet-4", name: "Cursed Queen", category: "Pets & Eggs", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Pet kutukan langka untuk push endgame.", icon: "fa-ghost" },
+            { id: "pet-5", name: "Wheel Guardian", category: "Pets & Eggs", price: 4500, rarity: "epic", badge: "EPIC", desc: "Penjaga roda kuno dengan pertahanan kuat.", icon: "fa-dharmachakra" },
+            { id: "pet-6", name: "Monkey King", category: "Pets & Eggs", price: 3000, rarity: "epic", badge: "EPIC", desc: "Raja kera dengan bonus damage kritikal.", icon: "fa-paw" },
+            { id: "egg-1", name: "Normal Egg", category: "Pets & Eggs", price: 100, rarity: "common", badge: "EGG", desc: "Telur standar untuk koleksi pet awal.", icon: "fa-egg" },
+            { id: "egg-2", name: "Beast Egg", category: "Pets & Eggs", price: 100, rarity: "rare", badge: "EGG", desc: "Peluang lebih tinggi mendapatkan pet langka.", icon: "fa-egg" },
+
+            // ---- GEAR ----
+            { id: "gear-1", name: "Fused Devil Scythe", category: "Gear", price: 5800, rarity: "mythic", badge: "MYTHIC", desc: "Sabit iblis gabungan, attack & crit maksimal.", icon: "fa-skull-crossbones" },
+            { id: "gear-2", name: "Staff of Seven Jewels", category: "Gear", price: 2990, rarity: "legendary", badge: "LEGEND", desc: "Tongkat tujuh permata penambah magic power.", icon: "fa-wand-magic-sparkles" },
+            { id: "gear-3", name: "Gun Devil's Maw", category: "Gear", price: 2999, rarity: "mythic", badge: "MYTHIC", desc: "Senjata api jarak jauh dengan DPS brutal.", icon: "fa-crosshairs" },
+            { id: "gear-4", name: "Crossbow Armguard", category: "Gear", price: 2500, rarity: "rare", badge: "RARE", desc: "Pelindung lengan dengan panah otomatis.", icon: "fa-shield" },
+            { id: "gear-5", name: "Frostbite Katana", category: "Gear", price: 3500, rarity: "epic", badge: "EPIC", desc: "Katana es dengan efek slow pada musuh.", icon: "fa-khanda" },
+            { id: "gear-6", name: "Twin Devil Claws", category: "Gear", price: 2000, rarity: "legendary", badge: "LEGEND", desc: "Cakar kembar berkecepatan tebas tinggi.", icon: "fa-hand-fist" },
+            { id: "gear-7", name: "Gaara Sand Gourd", category: "Gear", price: 4000, rarity: "epic", badge: "EPIC", desc: "Guci pasir ikonik dengan pertahanan & attack area.", icon: "fa-hourglass-half" },
+            { id: "gear-8", name: "Ulquiorra Horn Helm", category: "Gear", price: 3200, rarity: "legendary", badge: "LEGEND", desc: "Helm tanduk ikonik penambah HP & attack.", icon: "fa-helmet-safety" }
+        ];
+
+        const RARITY_STYLES = {
+            mythic:    { cardClass: "rarity-mythic has-shimmer",    badgeBg: "bg-[#ff2e63] text-white", iconColor: "text-[#ff2e63]" },
+            legendary: { cardClass: "rarity-legendary has-shimmer", badgeBg: "bg-[#fbbf24] text-black", iconColor: "text-[#fbbf24]" },
+            epic:      { cardClass: "rarity-epic",                  badgeBg: "bg-[#a855f7] text-white", iconColor: "text-[#c084fc]" },
+            rare:      { cardClass: "rarity-rare",                  badgeBg: "bg-[#22d3ee] text-black", iconColor: "text-[#22d3ee]" },
+            common:    { cardClass: "rarity-common",                badgeBg: "bg-[#10b981] text-black", iconColor: "text-[#34d399]" }
+        };
+
+        // =========================================================================
+        // STATE APLIKASI
+        // =========================================================================
+        let activeCategory = "Passes";
+        let searchQuery = "";
+        let cart = []; // [{ id, name, category, price, qty }]
+        let selectedPayment = PAYMENT_METHODS[0].id;
+        let appliedVoucher = null; // { code, discount, minPurchase, label }
+
+        // =========================================================================
+        // HELPER FUNCTIONS
+        // =========================================================================
+        function formatRupiah(num) {
+            return "Rp " + Number(num || 0).toLocaleString("id-ID");
+        }
+
+        function escapeHtml(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function showToast(message, type = "info") {
+            const container = document.getElementById("toastContainer");
+            if (!container) return;
+            const toast = document.createElement("div");
+            const colorClass = type === "success"
+                ? "bg-[#06241a] border-[#10b981] text-[#6ee7b7]"
+                : type === "error"
+                    ? "bg-[#2a0914] border-[#ff2e63] text-[#fda4af]"
+                    : "bg-[#110d24] border-[#22d3ee] text-[#67e8f9]";
+            toast.className = `pointer-events-auto border-2 shadow-[3px_3px_0_#000] px-3.5 py-2.5 font-silk text-[11px] font-bold flex items-center gap-2 ${colorClass}`;
+            toast.innerHTML = `<i class="fa-solid ${type === "success" ? "fa-check" : type === "error" ? "fa-triangle-exclamation" : "fa-bolt"}"></i><span>${escapeHtml(message)}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.remove();
+            }, 2400);
+        }
+
+        function spawnPixelParticles() {
+            const container = document.getElementById("pixelParticles");
+            if (!container) return;
+            const colors = ["#a855f7", "#22d3ee", "#fbbf24", "#ff2e63", "#10b981"];
+            const count = 20;
+            for (let i = 0; i < count; i++) {
+                const dot = document.createElement("span");
+                dot.className = "pixel-particle";
+                const size = Math.random() > 0.5 ? 4 : 6;
+                dot.style.width = size + "px";
+                dot.style.height = size + "px";
+                dot.style.left = Math.random() * 100 + "%";
+                dot.style.backgroundColor = colors[i % colors.length];
+                dot.style.animationDuration = (9 + Math.random() * 12) + "s";
+                dot.style.animationDelay = (Math.random() * 10) + "s";
+                container.appendChild(dot);
+            }
+        }
+
+        // =========================================================================
+        // RENDER TABS & PRODUK
+        // =========================================================================
+        function renderTabs() {
+            const container = document.getElementById("categoryTabs");
+            if (!container) return;
+            container.innerHTML = CATEGORIES.map((cat) => {
+                const isActive = activeCategory === cat.id;
+                const cls = isActive
+                    ? "bg-[#fbbf24] text-black border-black shadow-[3px_3px_0_#000]"
+                    : "bg-[#110d24] text-slate-300 border-[#3b2d6b] hover:border-[#a855f7] hover:text-white";
+                return `
+                    <button type="button" data-category="${escapeHtml(cat.id)}" class="tab-btn pixel-btn shrink-0 px-3.5 py-2.5 flex items-center gap-2 font-pixel text-[9px] cursor-pointer ${cls}">
+                        <i class="fa-solid ${cat.icon}"></i>
+                        <span>${escapeHtml(cat.label)}</span>
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function renderProducts(animate) {
+            const grid = document.getElementById("productGrid");
+            const emptyState = document.getElementById("emptyState");
+            const countText = document.getElementById("catalogCountText");
+            if (!grid || !emptyState || !countText) return;
+
+            const q = searchQuery.trim().toLowerCase();
+            const filtered = PRODUCTS.filter((p) => {
+                const matchCat = q ? true : p.category === activeCategory;
+                const matchSearch = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || (p.desc || "").toLowerCase().includes(q);
+                return matchCat && matchSearch;
+            });
+
+            countText.textContent = q
+                ? `Ditemukan ${filtered.length} item untuk "${searchQuery.trim()}"`
+                : `Menampilkan ${filtered.length} item di [${activeCategory}]`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+            grid.innerHTML = filtered.map((p) => {
+                const r = RARITY_STYLES[p.rarity] || RARITY_STYLES.common;
+                const inCart = cart.find((c) => c.id === p.id);
+                const badgeText = p.badge || p.rarity.toUpperCase();
+
+                const actionHtml = inCart
+                    ? `
+                        <div class="flex items-center gap-1.5">
+                            <button type="button" data-action="dec" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#ff2e63] hover:bg-[#ff4d79] text-white font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Kurangi">-</button>
+                            <span class="min-w-[28px] text-center font-silk text-sm font-bold text-[#fbbf24]">${inCart.qty}</span>
+                            <button type="button" data-action="inc" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#10b981] hover:bg-[#34d399] text-black font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Tambah">+</button>
+                        </div>
+                    `
+                    : `
+                        <button type="button" data-action="add" data-id="${escapeHtml(p.id)}" class="pixel-btn px-3.5 py-2 bg-[#a855f7] hover:bg-[#c084fc] text-white font-pixel text-[9px] flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-plus"></i> BELI
+                        </button>
+                    `;
+
+                return `
+                    <article class="pixel-card ${r.cardClass} p-4 flex flex-col justify-between gap-3 ${animate ? "tab-fade-in" : ""}">
+                        <div class="space-y-2.5">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="w-11 h-11 bg-[#09061a] border-2 border-[#3b2d6b] shadow-[2px_2px_0_#000] flex items-center justify-center shrink-0">
+                                    <i class="fa-solid ${escapeHtml(p.icon || "fa-gem")} ${r.iconColor} text-lg"></i>
+                                </div>
+                                <span class="pixel-badge ${r.badgeBg} shrink-0">${escapeHtml(badgeText)}</span>
+                            </div>
+                            <div>
+                                <p class="font-silk text-[10px] text-slate-400 uppercase tracking-wide">${escapeHtml(p.category)}</p>
+                                <h3 class="font-silk text-sm font-bold text-white leading-snug mt-0.5">${escapeHtml(p.name)}</h3>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed">${escapeHtml(p.desc || "Via Gift / Trade In-Game")}</p>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t-2 border-dashed border-[#3b2d6b] flex items-center justify-between gap-2">
+                            <span class="font-silk text-base font-bold text-[#fbbf24]">${formatRupiah(p.price)}</span>
+                            ${actionHtml}
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // =========================================================================
+        // KERANJANG & CHECKOUT
+        // =========================================================================
+        function getCartSubtotal() {
+            return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        }
+
+        function getCartTotalQty() {
+            return cart.reduce((sum, item) => sum + item.qty, 0);
+        }
+
+        function addToCart(id) {
+            const product = PRODUCTS.find((p) => p.id === id);
+            if (!product) return;
+            const existing = cart.find((c) => c.id === id);
+            if (existing) existing.qty += 1;
+            else cart.push({ id: product.id, name: product.name, category: product.category, price: product.price, qty: 1 });
+            showToast(`${product.name} masuk bag!`, "success");
+            syncCartUI();
+            renderProducts(false);
+        }
+
+        function updateQty(id, delta) {
+            const idx = cart.findIndex((c) => c.id === id);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            syncCartUI();
+            renderProducts(false);
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter((c) => c.id !== id);
+            syncCartUI();
+            renderProducts(false);
+        }
+
+        function clearCart() {
+            cart = [];
+            appliedVoucher = null;
+            const vInput = document.getElementById("voucherInput");
+            if (vInput) vInput.value = "";
+            hideVoucherFeedback();
+            syncCartUI();
+            renderProducts(false);
+            showToast("Keranjang dikosongkan", "info");
+        }
+
+        function showVoucherFeedback(text, isSuccess) {
+            const box = document.getElementById("voucherFeedback");
+            const textEl = document.getElementById("voucherFeedbackText");
+            const removeBtn = document.getElementById("removeVoucherBtn");
+            if (!box || !textEl || !removeBtn) return;
+            box.classList.remove("hidden", "bg-[#06241a]", "text-[#34d399]", "bg-[#2a0914]", "text-[#fda4af]");
+            if (isSuccess) {
+                box.classList.add("bg-[#06241a]", "text-[#34d399]");
+                removeBtn.classList.remove("hidden");
+            } else {
+                box.classList.add("bg-[#2a0914]", "text-[#fda4af]");
+                removeBtn.classList.add("hidden");
+            }
+            textEl.textContent = text;
+        }
+
+        function hideVoucherFeedback() {
+            const box = document.getElementById("voucherFeedback");
+            if (box) box.classList.add("hidden");
+        }
+
+        function applyVoucher() {
+            const input = document.getElementById("voucherInput");
+            if (!input) return;
+            const code = input.value.trim().toUpperCase();
+            if (!code) {
+                showVoucherFeedback("Masukkan kode voucher terlebih dahulu.", false);
+                return;
+            }
+            const voucher = VOUCHERS[code];
+            if (!voucher) {
+                appliedVoucher = null;
+                showVoucherFeedback(`Voucher "${code}" tidak valid.`, false);
+                syncCartUI();
+                return;
+            }
+            const subtotal = getCartSubtotal();
+            if (subtotal < voucher.minPurchase) {
+                appliedVoucher = null;
+                showVoucherFeedback(`Minimal belanja ${formatRupiah(voucher.minPurchase)} untuk ${code}.`, false);
+                syncCartUI();
+                return;
+            }
+            appliedVoucher = { code, ...voucher };
+            showVoucherFeedback(`Voucher ${code} berhasil dipakai! (-${formatRupiah(voucher.discount)})`, true);
+            syncCartUI();
+        }
+
+        function renderPaymentMethods() {
+            const grid = document.getElementById("paymentMethodsGrid");
+            if (!grid) return;
+            grid.innerHTML = PAYMENT_METHODS.map((pm) => {
+                const isSelected = selectedPayment === pm.id;
+                const cls = isSelected
+                    ? "bg-[#22d3ee] text-black border-black font-bold"
+                    : "bg-[#09061a] text-slate-300 border-[#3b2d6b] hover:border-[#22d3ee]";
+                return `
+                    <button type="button" data-payment="${escapeHtml(pm.id)}" class="payment-btn pixel-btn px-2.5 py-2 text-[11px] font-silk flex items-center gap-2 cursor-pointer text-left ${cls}">
+                        <i class="fa-solid ${pm.icon} shrink-0"></i>
+                        <span class="truncate">${escapeHtml(pm.label)}</span>
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function syncCartUI() {
+            const totalQty = getCartTotalQty();
+            const subtotal = getCartSubtotal();
+
+            if (appliedVoucher && subtotal < appliedVoucher.minPurchase) {
+                appliedVoucher = null;
+                showVoucherFeedback("Subtotal kurang dari syarat voucher, voucher dilepas.", false);
+            }
+
+            const discount = appliedVoucher ? appliedVoucher.discount : 0;
+            const total = Math.max(0, subtotal - discount);
+
+            const badge = document.getElementById("cartBadge");
+            if (badge) badge.textContent = String(totalQty);
+
+            const mobileBar = document.getElementById("mobileCartBar");
+            const mobileCount = document.getElementById("mobileCartCount");
+            const mobileTotal = document.getElementById("mobileCartTotal");
+            if (mobileBar && mobileCount && mobileTotal) {
+                mobileBar.classList.toggle("hidden", totalQty === 0);
+                mobileCount.textContent = `${totalQty} ITEM`;
+                mobileTotal.textContent = formatRupiah(total);
+            }
+
+            const listEl = document.getElementById("cartItemsList");
+            const emptyMsg = document.getElementById("cartEmptyMsg");
+            const formSection = document.getElementById("checkoutFormSection");
+            const actions = document.getElementById("checkoutActions");
+            const clearBtn = document.getElementById("clearCartBtn");
+
+            if (!listEl || !emptyMsg || !formSection || !actions || !clearBtn) return;
+
+            if (cart.length === 0) {
+                listEl.innerHTML = "";
+                emptyMsg.classList.remove("hidden");
+                formSection.classList.add("hidden");
+                actions.classList.add("hidden");
+                clearBtn.classList.add("hidden");
+                return;
+            }
+
+            emptyMsg.classList.add("hidden");
+            formSection.classList.remove("hidden");
+            actions.classList.remove("hidden");
+            clearBtn.classList.remove("hidden");
+
+            listEl.innerHTML = cart.map((item) => `
+                <div class="bg-[#09061a] border-2 border-[#3b2d6b] p-3 flex items-center justify-between gap-2 shadow-[2px_2px_0_#000]">
+                    <div class="min-w-0">
+                        <p class="font-silk text-xs font-bold text-white truncate">${escapeHtml(item.name)}</p>
+                        <p class="text-[11px] font-silk text-[#fbbf24] mt-0.5">${formatRupiah(item.price)} x ${item.qty}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" data-cart-action="dec" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#1b143b] hover:bg-[#271d52] text-white text-xs font-bold cursor-pointer">-</button>
+                        <span class="min-w-[20px] text-center font-silk text-xs text-white">${item.qty}</span>
+                        <button type="button" data-cart-action="inc" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#10b981] hover:bg-[#34d399] text-black text-xs font-bold cursor-pointer">+</button>
+                        <button type="button" data-cart-action="remove" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#ff2e63] hover:bg-[#ff4d79] text-white text-xs cursor-pointer" aria-label="Hapus item">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+
+            const subEl = document.getElementById("summarySubtotal");
+            const discRow = document.getElementById("summaryDiscountRow");
+            const discLabel = document.getElementById("summaryDiscountLabel");
+            const discEl = document.getElementById("summaryDiscount");
+            const totalEl = document.getElementById("summaryTotal");
+
+            if (subEl) subEl.textContent = formatRupiah(subtotal);
+            if (discRow && discLabel && discEl) {
+                if (discount > 0 && appliedVoucher) {
+                    discRow.classList.remove("hidden");
+                    discLabel.textContent = `Voucher (${appliedVoucher.code})`;
+                    discEl.textContent = `- ${formatRupiah(discount)}`;
+                } else {
+                    discRow.classList.add("hidden");
+                }
+            }
+            if (totalEl) totalEl.textContent = formatRupiah(total);
+        }
+
+        function openCart() {
+            const overlay = document.getElementById("cartOverlay");
+            const drawer = document.getElementById("cartDrawer");
+            if (!overlay || !drawer) return;
+            overlay.classList.remove("hidden");
+            requestAnimationFrame(() => {
+                drawer.classList.remove("translate-x-full");
+            });
+        }
+
+        function closeCart() {
+            const overlay = document.getElementById("cartOverlay");
+            const drawer = document.getElementById("cartDrawer");
+            if (!overlay || !drawer) return;
+            drawer.classList.add("translate-x-full");
+            setTimeout(() => {
+                overlay.classList.add("hidden");
+            }, 200);
+        }
+
+        function buildOrderMessage() {
+            const usernameInput = document.getElementById("robloxUsername");
+            const errorEl = document.getElementById("usernameError");
+            const username = usernameInput ? usernameInput.value.trim() : "";
+
+            if (!username) {
+                if (errorEl) errorEl.classList.remove("hidden");
+                usernameInput?.focus();
+                showToast("Isi Username Roblox terlebih dahulu!", "error");
+                return null;
+            }
+            if (errorEl) errorEl.classList.add("hidden");
+
+            const subtotal = getCartSubtotal();
+            const discount = appliedVoucher ? appliedVoucher.discount : 0;
+            const total = Math.max(0, subtotal - discount);
+
+            const itemsLines = cart.map((item, idx) =>
+                `${idx + 1}. ${item.name} (${item.category}) x${item.qty} = ${formatRupiah(item.price * item.qty)}`
+            ).join("\n");
+
+            const lines = [
+                `*ORDER - ${STORE_CONFIG.storeName.toUpperCase()}*`,
+                `========================`,
+                `Username Roblox: ${username}`,
+                `Metode Bayar: ${selectedPayment}`,
+                `------------------------`,
+                `Daftar Item:`,
+                itemsLines,
+                `------------------------`,
+                `Subtotal: ${formatRupiah(subtotal)}`
+            ];
+
+            if (appliedVoucher) {
+                lines.push(`Voucher (${appliedVoucher.code}): -${formatRupiah(discount)}`);
+            }
+
+            lines.push(`*TOTAL BAYAR: ${formatRupiah(total)}*`);
+            lines.push(`========================`);
+            lines.push(`Pengiriman: Via Gift / Trade In-Game`);
+            lines.push(`Mohon diproses ya min, terima kasih!`);
+
+            return lines.join("\n");
+        }
+
+        // =========================================================================
+        // OPSIONAL: LIVE SYNC GOOGLE SHEETS CSV
+        // =========================================================================
+        async function loadProductsFromSheet() {
+            if (!STORE_CONFIG.googleSheetsCsvUrl) return;
+            try {
+                const res = await fetch(STORE_CONFIG.googleSheetsCsvUrl);
+                if (!res.ok) return;
+                const text = await res.text();
+                const rows = text.split(/\r?\n/).filter((r) => r.trim());
+                if (rows.length < 2) return;
+                const headers = rows[0].split(",").map((h) => h.trim().toLowerCase());
+                const parsed = [];
+                for (let i = 1; i < rows.length; i++) {
+                    const cols = rows[i].split(",").map((c) => c.trim().replace(/^"|"$/g, ""));
+                    const obj = {};
+                    headers.forEach((h, idx) => { obj[h] = cols[idx] || ""; });
+                    if (obj.id && obj.name && obj.price) {
+                        parsed.push({
+                            id: obj.id,
+                            name: obj.name,
+                            category: obj.category || "Passes",
+                            price: parseInt(obj.price.replace(/[^0-9]/g, ""), 10) || 0,
+                            rarity: (obj.rarity || "rare").toLowerCase(),
+                            badge: obj.badge || "",
+                            desc: obj.desc || "Via Gift / Trade In-Game",
+                            icon: obj.icon || "fa-gem"
+                        });
+                    }
+                }
+                if (parsed.length > 0) {
+                    PRODUCTS = parsed;
+                    document.getElementById("sheetSyncBadge")?.classList.remove("hidden");
+                    renderProducts(true);
+                }
+            } catch (err) {
+                console.warn("Google Sheets CSV dilewati:", err);
+            }
+        }
+
+        // =========================================================================
+        // SIMPLE, ROCK-SOLID LIVE CHAT WIDGET (CLICK ONLY, NO DRAG CONFLICTS)
+        // =========================================================================
+        function initLiveChatWidget() {
+            const toggleBtn = document.getElementById("chatToggleBtn");
+            const closeBtn = document.getElementById("chatCloseBtn");
+            const popup = document.getElementById("chatPopup");
+            const icon = document.getElementById("chatToggleIcon");
+            const waFloat = document.getElementById("floatWaLink");
+            const tgFloat = document.getElementById("floatTgLink");
+
+            if (waFloat) {
+                const msg = `Halo Admin ${STORE_CONFIG.storeName}, saya mau tanya seputar order.`;
+                waFloat.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+            }
+            if (tgFloat) {
+                tgFloat.href = `https://t.me/${STORE_CONFIG.telegramUsername}`;
+            }
+
+            if (!toggleBtn || !popup) return;
+
+            function setOpen(open) {
+                if (open) {
+                    popup.classList.remove("hidden");
+                    if (icon) icon.className = "fa-solid fa-xmark text-xl";
+                } else {
+                    popup.classList.add("hidden");
+                    if (icon) icon.className = "fa-solid fa-headset text-xl";
+                }
+            }
+
+            toggleBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                setOpen(popup.classList.contains("hidden"));
+            });
+
+            closeBtn?.addEventListener("click", (e) => {
+                e.stopPropagation();
+                setOpen(false);
+            });
+        }
+
+        // =========================================================================
+        // INISIALISASI APLIKASI
+        // =========================================================================
+        document.addEventListener("DOMContentLoaded", () => {
+            const yearEl = document.getElementById("currentYear");
+            if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+            spawnPixelParticles();
+            initLiveChatWidget();
+
+            document.querySelectorAll(".jump-tab-btn").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    activeCategory = btn.dataset.jump || "Passes";
+                    searchQuery = "";
+                    const sInput = document.getElementById("searchInput");
+                    if (sInput) sInput.value = "";
+                    document.getElementById("clearSearchBtn")?.classList.add("hidden");
+                    renderTabs();
+                    renderProducts(true);
+                });
+            });
+
+            document.getElementById("categoryTabs")?.addEventListener("click", (e) => {
+                const btn = e.target.closest(".tab-btn");
+                if (!btn) return;
+                activeCategory = btn.dataset.category || "Passes";
+                renderTabs();
+                renderProducts(true);
+            });
+
+            document.getElementById("productGrid")?.addEventListener("click", (e) => {
+                const btn = e.target.closest("button[data-action]");
+                if (!btn) return;
+                const id = btn.dataset.id;
+                const action = btn.dataset.action;
+                if (!id) return;
+                if (action === "add") addToCart(id);
+                else if (action === "inc") updateQty(id, 1);
+                else if (action === "dec") updateQty(id, -1);
+            });
+
+            document.getElementById("cartItemsList")?.addEventListener("click", (e) => {
+                const btn = e.target.closest("button[data-cart-action]");
+                if (!btn) return;
+                const id = btn.dataset.id;
+                const action = btn.dataset.cartAction;
+                if (!id) return;
+                if (action === "inc") updateQty(id, 1);
+                else if (action === "dec") updateQty(id, -1);
+                else if (action === "remove") removeFromCart(id);
+            });
+
+            document.getElementById("paymentMethodsGrid")?.addEventListener("click", (e) => {
+                const btn = e.target.closest(".payment-btn");
+                if (!btn) return;
+                selectedPayment = btn.dataset.payment || PAYMENT_METHODS[0].id;
+                renderPaymentMethods();
+            });
+
+            const searchInput = document.getElementById("searchInput");
+            const clearSearchBtn = document.getElementById("clearSearchBtn");
+            searchInput?.addEventListener("input", (e) => {
+                searchQuery = e.target.value;
+                clearSearchBtn?.classList.toggle("hidden", !searchQuery.trim());
+                renderProducts(false);
+            });
+            clearSearchBtn?.addEventListener("click", () => {
+                searchQuery = "";
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                clearSearchBtn.classList.add("hidden");
+                renderProducts(true);
+            });
+
+            document.getElementById("openCartBtn")?.addEventListener("click", openCart);
+            document.getElementById("mobileCartOpenBtn")?.addEventListener("click", openCart);
+            document.getElementById("closeCartBtn")?.addEventListener("click", closeCart);
+            document.getElementById("clearCartBtn")?.addEventListener("click", clearCart);
+            document.getElementById("cartOverlay")?.addEventListener("click", (e) => {
+                if (e.target && e.target.id === "cartOverlay") closeCart();
+            });
+
+            document.getElementById("robloxUsername")?.addEventListener("input", (e) => {
+                if (e.target.value.trim()) {
+                    document.getElementById("usernameError")?.classList.add("hidden");
+                }
+            });
+
+            document.getElementById("applyVoucherBtn")?.addEventListener("click", applyVoucher);
+            document.getElementById("removeVoucherBtn")?.addEventListener("click", () => {
+                appliedVoucher = null;
+                const vInput = document.getElementById("voucherInput");
+                if (vInput) vInput.value = "";
+                hideVoucherFeedback();
+                syncCartUI();
+            });
+
+            document.getElementById("checkoutWaBtn")?.addEventListener("click", () => {
+                if (cart.length === 0) return;
+                const msg = buildOrderMessage();
+                if (!msg) return;
+                window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+            });
+
+            document.getElementById("checkoutTgBtn")?.addEventListener("click", () => {
+                if (cart.length === 0) return;
+                const msg = buildOrderMessage();
+                if (!msg) return;
+                window.open(`https://t.me/${STORE_CONFIG.telegramUsername}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+            });
+
+            renderTabs();
+            renderProducts(true);
+            renderPaymentMethods();
+            syncCartUI();
+            loadProductsFromSheet();
+
+            if (STORE_CONFIG.googleSheetsCsvUrl && STORE_CONFIG.autoRefreshSeconds > 0) {
+                setInterval(() => {
+                    loadProductsFromSheet();
+                }, STORE_CONFIG.autoRefreshSeconds * 1000);
+            }
+        });
+    </script>
 </body>
 </html>
