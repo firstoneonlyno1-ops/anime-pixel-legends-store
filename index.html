@@ -112,6 +112,8 @@
             --bg-panel: #110d24;
             --bg-panel-alt: #181233;
             --pixel-line: #3b2d6b;
+            --divine: #38bdf8;
+            --secret: #f43f5e;
             --mythic: #ff2e63;
             --legendary: #fbbf24;
             --epic: #a855f7;
@@ -299,12 +301,12 @@
             transition: transform 0.08s steps(2, end), box-shadow 0.08s steps(2, end), background-color 0.15s ease;
         }
 
-        .pixel-btn:hover {
+        .pixel-btn:hover:not(:disabled) {
             transform: translate(-1px, -1px);
             box-shadow: 4px 4px 0 0 #000000;
         }
 
-        .pixel-btn:active {
+        .pixel-btn:active:not(:disabled) {
             transform: translateY(2px);
             box-shadow: 1px 1px 0 0 #000000;
         }
@@ -319,6 +321,12 @@
         }
 
         /* Rarity Border Styles & Glow on Hover */
+        .rarity-divine { border-color: #38bdf8; }
+        .rarity-divine:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 22px rgba(56, 189, 248, 0.7), 0 0 8px rgba(255, 255, 255, 0.4); }
+
+        .rarity-secret { border-color: #f43f5e; }
+        .rarity-secret:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 20px rgba(244, 63, 94, 0.65); }
+
         .rarity-mythic { border-color: #ff2e63; }
         .rarity-mythic:hover { transform: translate(-2px, -3px); box-shadow: 6px 6px 0 #000, 0 0 16px rgba(255, 46, 99, 0.45); }
 
@@ -484,7 +492,6 @@
 
                 <!-- Animated Pixel-Art SVG Decorative Mascots -->
                 <div class="hidden md:flex items-center justify-center gap-4 pr-2 shrink-0" aria-hidden="true">
-                    <!-- Pixel Sword SVG -->
                     <div class="animate-bob-slow w-14 h-14 bg-[#09061a] border-[3px] border-[#22d3ee] shadow-[4px_4px_0_#000] flex items-center justify-center">
                         <svg viewBox="0 0 16 16" class="w-9 h-9" style="image-rendering: pixelated;">
                             <rect x="12" y="1" width="3" height="3" fill="#22d3ee"/>
@@ -496,7 +503,6 @@
                             <rect x="2" y="12" width="3" height="3" fill="#a855f7"/>
                         </svg>
                     </div>
-                    <!-- Pixel Crown SVG -->
                     <div class="animate-bob-mid w-16 h-16 bg-[#09061a] border-[3px] border-[#fbbf24] shadow-[4px_4px_0_#000] flex items-center justify-center -mt-4">
                         <svg viewBox="0 0 16 16" class="w-10 h-10" style="image-rendering: pixelated;">
                             <rect x="2" y="11" width="12" height="3" fill="#fbbf24"/>
@@ -508,7 +514,6 @@
                             <rect x="7" y="11" width="2" height="2" fill="#ff2e63"/>
                         </svg>
                     </div>
-                    <!-- Pixel Gem SVG -->
                     <div class="animate-bob-fast w-14 h-14 bg-[#09061a] border-[3px] border-[#ff2e63] shadow-[4px_4px_0_#000] flex items-center justify-center mt-2">
                         <svg viewBox="0 0 16 16" class="w-9 h-9" style="image-rendering: pixelated;">
                             <rect x="5" y="2" width="6" height="2" fill="#ff8fab"/>
@@ -534,11 +539,13 @@
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
             <p id="catalogCountText" class="font-silk text-[#fbbf24]">Memuat katalog...</p>
             <div class="flex flex-wrap items-center gap-2 text-[10px] font-silk">
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-gradient-to-r from-[#38bdf8] to-[#f8fafc] border border-black"></span> DIVINE</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#f43f5e] border border-black"></span> SECRET</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#ff2e63] border border-black"></span> MYTHIC</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#fbbf24] border border-black"></span> LEGEND</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#a855f7] border border-black"></span> EPIC</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#22d3ee] border border-black"></span> RARE</span>
-                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#10b981] border border-black"></span> PASS/EGG</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#10b981] border border-black"></span> COMMON</span>
                 <span id="sheetSyncBadge" class="hidden inline-flex items-center gap-1 text-[#10b981]">
                     <i class="fa-solid fa-cloud-arrow-down"></i> LIVE CSV
                 </span>
@@ -729,7 +736,16 @@
             storeName: "Anime Pixel Legends Store",
             whatsappNumber: "6281234567890", // Format internasional tanpa +
             telegramUsername: "animepixellegends_admin", // Tanpa @
-            googleSheetsCsvUrl: "", // Opsional: link CSV publik Google Sheets
+            // Opsional: jika pakai 1 sheet gabungan
+            googleSheetsCsvUrl: "",
+            // Direkomendasikan: 5 tab terpisah di Google Sheets (Publish each sheet as CSV)
+            sheetUrls: {
+                "Passes": "",
+                "Bundles & Skins": "",
+                "Heroes": "",
+                "Pets & Eggs": "",
+                "Gear": ""
+            },
             autoRefreshSeconds: 60 // Interval auto-refresh katalog CSV (detik)
         };
 
@@ -758,61 +774,63 @@
 
         let PRODUCTS = [
             // ---- PASSES ----
-            { id: "pass-1", name: "INSTANT CREST ROLL", category: "Passes", price: 8000, rarity: "rare", badge: "PASS", desc: "Skip animasi roll crest secara instan.", icon: "fa-bolt" },
-            { id: "pass-2", name: "2x DROPS", category: "Passes", price: 18000, rarity: "legendary", badge: "BEST SELLER", desc: "Gandakan drop item & material di setiap stage.", icon: "fa-gem" },
-            { id: "pass-3", name: "VIP", category: "Passes", price: 15000, rarity: "epic", badge: "POPULER", desc: "Tag VIP eksklusif & bonus reward harian.", icon: "fa-crown" },
-            { id: "pass-4", name: "MORE PET STORAGE", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Perbesar kapasitas penyimpanan pet.", icon: "fa-paw" },
-            { id: "pass-5", name: "BIGGER BAG", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Tambah slot inventory hero & gear.", icon: "fa-bag-shopping" },
-            { id: "pass-6", name: "2x SPEED", category: "Passes", price: 14850, rarity: "rare", badge: "PASS", desc: "Tingkatkan kecepatan bertarung & grinding 2x.", icon: "fa-forward-fast" },
-            { id: "pass-7", name: "SKIP SUMMON ANIMATION", category: "Passes", price: 6900, rarity: "common", badge: "MURAH", desc: "Gacha & summon hero jauh lebih cepat.", icon: "fa-wand-sparkles" },
+            { id: "pass-1", name: "INSTANT CREST ROLL", category: "Passes", price: 8000, rarity: "rare", badge: "PASS", desc: "Skip animasi roll crest secara instan.", icon: "fa-bolt", status: "READY", stock: 999 },
+            { id: "pass-2", name: "2x DROPS", category: "Passes", price: 18000, rarity: "legendary", badge: "BEST SELLER", desc: "Gandakan drop item & material di setiap stage.", icon: "fa-gem", status: "READY", stock: 999 },
+            { id: "pass-3", name: "VIP", category: "Passes", price: 15000, rarity: "epic", badge: "POPULER", desc: "Tag VIP eksklusif & bonus reward harian.", icon: "fa-crown", status: "READY", stock: 999 },
+            { id: "pass-4", name: "MORE PET STORAGE", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Perbesar kapasitas penyimpanan pet.", icon: "fa-paw", status: "READY", stock: 999 },
+            { id: "pass-5", name: "BIGGER BAG", category: "Passes", price: 14890, rarity: "common", badge: "PASS", desc: "Tambah slot inventory hero & gear.", icon: "fa-bag-shopping", status: "READY", stock: 999 },
+            { id: "pass-6", name: "2x SPEED", category: "Passes", price: 14850, rarity: "rare", badge: "PASS", desc: "Tingkatkan kecepatan bertarung & grinding 2x.", icon: "fa-forward-fast", status: "READY", stock: 999 },
+            { id: "pass-7", name: "SKIP SUMMON ANIMATION", category: "Passes", price: 6900, rarity: "common", badge: "MURAH", desc: "Gacha & summon hero jauh lebih cepat.", icon: "fa-wand-sparkles", status: "READY", stock: 999 },
 
             // ---- BUNDLES & SKINS ----
-            { id: "bnd-1", name: "STARTER BUNDLE", category: "Bundles & Skins", price: 12000, rarity: "common", badge: "BUNDLE", desc: "Paket pemula lengkap untuk push stage awal.", icon: "fa-gift" },
-            { id: "bnd-2", name: "HERO BUNDLE", category: "Bundles & Skins", price: 25000, rarity: "rare", badge: "BUNDLE", desc: "Paket hemat berisi hero & resource upgrade.", icon: "fa-shield-halved" },
-            { id: "bnd-3", name: "TAMPEST BUNDLE", category: "Bundles & Skins", price: 35000, rarity: "epic", badge: "HOT", desc: "Bundle bertema Tempest dengan item langka.", icon: "fa-wind" },
-            { id: "bnd-4", name: "LEGEND BUNDLE", category: "Bundles & Skins", price: 55000, rarity: "legendary", badge: "TOP", desc: "Paket sultan dengan hadiah tier Legendary.", icon: "fa-crown" },
-            { id: "bnd-5", name: "ABYSSAL FROST SKIN BUNDLE", category: "Bundles & Skins", price: 45000, rarity: "mythic", badge: "LIMITED", desc: "Koleksi lengkap skin bertema Abyssal Frost.", icon: "fa-snowflake" },
-            { id: "skn-1", name: "FROST LIONESS", category: "Bundles & Skins", price: 15000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Lioness efek es eksklusif.", icon: "fa-icicles" },
-            { id: "skn-2", name: "FROST OVERLORD", category: "Bundles & Skins", price: 22000, rarity: "legendary", badge: "SKIN", desc: "Skin Frost Overlord aura penguasa es.", icon: "fa-icicles" },
-            { id: "skn-3", name: "FROST UNION", category: "Bundles & Skins", price: 20000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Union dengan efek kristal biru.", icon: "fa-snowflake" },
-            { id: "skn-4", name: "FROST DEVIL", category: "Bundles & Skins", price: 20000, rarity: "mythic", badge: "SKIN", desc: "Skin Frost Devil varian iblis beku.", icon: "fa-fire-flame-curved" },
-            { id: "skn-5", name: "FROST DEPAIR", category: "Bundles & Skins", price: 25000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Depair aura gelap elegan.", icon: "fa-moon" },
-            { id: "skn-6", name: "WHITE CLOAK SKIN", category: "Bundles & Skins", price: 12000, rarity: "rare", badge: "SKIN", desc: "Skin jubah putih klasik anime.", icon: "fa-shirt" },
+            { id: "bnd-1", name: "STARTER BUNDLE", category: "Bundles & Skins", price: 12000, rarity: "common", badge: "BUNDLE", desc: "Paket pemula lengkap untuk push stage awal.", icon: "fa-gift", status: "READY", stock: 999 },
+            { id: "bnd-2", name: "HERO BUNDLE", category: "Bundles & Skins", price: 25000, rarity: "rare", badge: "BUNDLE", desc: "Paket hemat berisi hero & resource upgrade.", icon: "fa-shield-halved", status: "READY", stock: 999 },
+            { id: "bnd-3", name: "TAMPEST BUNDLE", category: "Bundles & Skins", price: 35000, rarity: "epic", badge: "HOT", desc: "Bundle bertema Tempest dengan item langka.", icon: "fa-wind", status: "READY", stock: 999 },
+            { id: "bnd-4", name: "LEGEND BUNDLE", category: "Bundles & Skins", price: 55000, rarity: "legendary", badge: "TOP", desc: "Paket sultan dengan hadiah tier Legendary.", icon: "fa-crown", status: "READY", stock: 999 },
+            { id: "bnd-5", name: "ABYSSAL FROST SKIN BUNDLE", category: "Bundles & Skins", price: 45000, rarity: "mythic", badge: "LIMITED", desc: "Koleksi lengkap skin bertema Abyssal Frost.", icon: "fa-snowflake", status: "READY", stock: 999 },
+            { id: "skn-1", name: "FROST LIONESS", category: "Bundles & Skins", price: 15000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Lioness efek es eksklusif.", icon: "fa-icicles", status: "READY", stock: 999 },
+            { id: "skn-2", name: "FROST OVERLORD", category: "Bundles & Skins", price: 22000, rarity: "legendary", badge: "SKIN", desc: "Skin Frost Overlord aura penguasa es.", icon: "fa-icicles", status: "READY", stock: 999 },
+            { id: "skn-3", name: "FROST UNION", category: "Bundles & Skins", price: 20000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Union dengan efek kristal biru.", icon: "fa-snowflake", status: "READY", stock: 999 },
+            { id: "skn-4", name: "FROST DEVIL", category: "Bundles & Skins", price: 20000, rarity: "mythic", badge: "SKIN", desc: "Skin Frost Devil varian iblis beku.", icon: "fa-fire-flame-curved", status: "READY", stock: 999 },
+            { id: "skn-5", name: "FROST DEPAIR", category: "Bundles & Skins", price: 25000, rarity: "epic", badge: "SKIN", desc: "Skin Frost Depair aura gelap elegan.", icon: "fa-moon", status: "READY", stock: 999 },
+            { id: "skn-6", name: "WHITE CLOAK SKIN", category: "Bundles & Skins", price: 12000, rarity: "rare", badge: "SKIN", desc: "Skin jubah putih klasik anime.", icon: "fa-shirt", status: "READY", stock: 999 },
 
             // ---- HEROES ----
-            { id: "hero-1", name: "Soul King", category: "Heroes", price: 20000, rarity: "mythic", badge: "MYTHIC", desc: "Hero DPS top-tier dengan serangan area luas.", icon: "fa-skull" },
-            { id: "hero-2", name: "Number One Hero", category: "Heroes", price: 850, rarity: "legendary", badge: "LEGEND", desc: "Fighter kuat dengan skill hantaman super.", icon: "fa-fist-raised" },
-            { id: "hero-3", name: "Final Moon Fang", category: "Heroes", price: 600, rarity: "mythic", badge: "MYTHIC", desc: "Pendekar pedang dengan kombo sabit bulan.", icon: "fa-moon" },
-            { id: "hero-4", name: "Crimson Lioness", category: "Heroes", price: 550, rarity: "legendary", badge: "LEGEND", desc: "Attacker berelemen api dengan attack speed tinggi.", icon: "fa-fire" },
-            { id: "hero-5", name: "Absolute Despair", category: "Heroes", price: 149999, rarity: "mythic", badge: "MYTHIC", desc: "Unit burst damage tertinggi untuk raid & boss.", icon: "fa-burst" },
-            { id: "hero-6", name: "Contract Queen", category: "Heroes", price: 12000, rarity: "legendary", badge: "LEGEND", desc: "Support/DPS serba bisa dengan skill kontrol.", icon: "fa-crown" },
-            { id: "hero-7", name: "Masked Ninja", category: "Heroes", price: 4500, rarity: "epic", badge: "EPIC", desc: "Ninja cepat dengan kritikal mematikan.", icon: "fa-user-ninja" },
-            { id: "hero-8", name: "Scout Rebel", category: "Heroes", price: 3500, rarity: "epic", badge: "EPIC", desc: "Unit mobilitas tinggi untuk clear wave cepat.", icon: "fa-feather-pointed" },
-            { id: "hero-9", name: "Ashen Knight Commander", category: "Heroes", price: 8000, rarity: "legendary", badge: "LEGEND", desc: "Komandan ksatria dengan serangan tebas berat.", icon: "fa-shield-halved" },
-            { id: "hero-10", name: "Tempest Slime", category: "Heroes", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Unit adaptif serba guna favorit meta.", icon: "fa-droplet" },
+            { id: "hero-1", name: "Soul King", category: "Heroes", price: 20000, rarity: "mythic", badge: "MYTHIC", desc: "Hero DPS top-tier dengan serangan area luas.", icon: "fa-skull", status: "READY", stock: 10 },
+            { id: "hero-2", name: "Number One Hero", category: "Heroes", price: 850, rarity: "legendary", badge: "LEGEND", desc: "Fighter kuat dengan skill hantaman super.", icon: "fa-fist-raised", status: "READY", stock: 50 },
+            { id: "hero-3", name: "Final Moon Fang", category: "Heroes", price: 600, rarity: "mythic", badge: "MYTHIC", desc: "Pendekar pedang dengan kombo sabit bulan.", icon: "fa-moon", status: "READY", stock: 50 },
+            { id: "hero-4", name: "Crimson Lioness", category: "Heroes", price: 550, rarity: "legendary", badge: "LEGEND", desc: "Attacker berelemen api dengan attack speed tinggi.", icon: "fa-fire", status: "READY", stock: 50 },
+            { id: "hero-5", name: "Absolute Despair", category: "Heroes", price: 149999, rarity: "mythic", badge: "MYTHIC", desc: "Unit burst damage tertinggi untuk raid & boss.", icon: "fa-burst", status: "READY", stock: 2 },
+            { id: "hero-6", name: "Contract Queen", category: "Heroes", price: 12000, rarity: "legendary", badge: "LEGEND", desc: "Support/DPS serba bisa dengan skill kontrol.", icon: "fa-crown", status: "READY", stock: 15 },
+            { id: "hero-7", name: "Masked Ninja", category: "Heroes", price: 4500, rarity: "epic", badge: "EPIC", desc: "Ninja cepat dengan kritikal mematikan.", icon: "fa-user-ninja", status: "READY", stock: 30 },
+            { id: "hero-8", name: "Scout Rebel", category: "Heroes", price: 3500, rarity: "epic", badge: "EPIC", desc: "Unit mobilitas tinggi untuk clear wave cepat.", icon: "fa-feather-pointed", status: "READY", stock: 30 },
+            { id: "hero-9", name: "Ashen Knight Commander", category: "Heroes", price: 8000, rarity: "legendary", badge: "LEGEND", desc: "Komandan ksatria dengan serangan tebas berat.", icon: "fa-shield-halved", status: "READY", stock: 20 },
+            { id: "hero-10", name: "Tempest Slime", category: "Heroes", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Unit adaptif serba guna favorit meta.", icon: "fa-droplet", status: "READY", stock: 20 },
 
             // ---- PETS & EGGS ----
-            { id: "pet-1", name: "Ten Tails", category: "Pets & Eggs", price: 10000, rarity: "mythic", badge: "MYTHIC", desc: "Pet terkuat dengan multiplier damage raksasa.", icon: "fa-dragon" },
-            { id: "pet-2", name: "Wish Dragon", category: "Pets & Eggs", price: 8500, rarity: "mythic", badge: "MYTHIC", desc: "Naga pengabul harapan, boost stat luar biasa.", icon: "fa-wand-sparkles" },
-            { id: "pet-3", name: "Nine Tail Chakra Fox", category: "Pets & Eggs", price: 5000, rarity: "legendary", badge: "LEGEND", desc: "Rubah ekor sembilan dengan aura chakra.", icon: "fa-fire" },
-            { id: "pet-4", name: "Cursed Queen", category: "Pets & Eggs", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Pet kutukan langka untuk push endgame.", icon: "fa-ghost" },
-            { id: "pet-5", name: "Wheel Guardian", category: "Pets & Eggs", price: 4500, rarity: "epic", badge: "EPIC", desc: "Penjaga roda kuno dengan pertahanan kuat.", icon: "fa-dharmachakra" },
-            { id: "pet-6", name: "Monkey King", category: "Pets & Eggs", price: 3000, rarity: "epic", badge: "EPIC", desc: "Raja kera dengan bonus damage kritikal.", icon: "fa-paw" },
-            { id: "egg-1", name: "Normal Egg", category: "Pets & Eggs", price: 100, rarity: "common", badge: "EGG", desc: "Telur standar untuk koleksi pet awal.", icon: "fa-egg" },
-            { id: "egg-2", name: "Beast Egg", category: "Pets & Eggs", price: 100, rarity: "rare", badge: "EGG", desc: "Peluang lebih tinggi mendapatkan pet langka.", icon: "fa-egg" },
+            { id: "pet-1", name: "Ten Tails", category: "Pets & Eggs", price: 10000, rarity: "mythic", badge: "MYTHIC", desc: "Pet terkuat dengan multiplier damage raksasa.", icon: "fa-dragon", status: "READY", stock: 10 },
+            { id: "pet-2", name: "Wish Dragon", category: "Pets & Eggs", price: 8500, rarity: "mythic", badge: "MYTHIC", desc: "Naga pengabul harapan, boost stat luar biasa.", icon: "fa-wand-sparkles", status: "READY", stock: 10 },
+            { id: "pet-3", name: "Nine Tail Chakra Fox", category: "Pets & Eggs", price: 5000, rarity: "legendary", badge: "LEGEND", desc: "Rubah ekor sembilan dengan aura chakra.", icon: "fa-fire", status: "READY", stock: 25 },
+            { id: "pet-4", name: "Cursed Queen", category: "Pets & Eggs", price: 6500, rarity: "legendary", badge: "LEGEND", desc: "Pet kutukan langka untuk push endgame.", icon: "fa-ghost", status: "READY", stock: 20 },
+            { id: "pet-5", name: "Wheel Guardian", category: "Pets & Eggs", price: 4500, rarity: "epic", badge: "EPIC", desc: "Penjaga roda kuno dengan pertahanan kuat.", icon: "fa-dharmachakra", status: "READY", stock: 25 },
+            { id: "pet-6", name: "Monkey King", category: "Pets & Eggs", price: 3000, rarity: "epic", badge: "EPIC", desc: "Raja kera dengan bonus damage kritikal.", icon: "fa-paw", status: "READY", stock: 30 },
+            { id: "egg-1", name: "Normal Egg", category: "Pets & Eggs", price: 100, rarity: "common", badge: "EGG", desc: "Telur standar untuk koleksi pet awal.", icon: "fa-egg", status: "READY", stock: 999 },
+            { id: "egg-2", name: "Beast Egg", category: "Pets & Eggs", price: 100, rarity: "rare", badge: "EGG", desc: "Peluang lebih tinggi mendapatkan pet langka.", icon: "fa-egg", status: "READY", stock: 999 },
 
             // ---- GEAR ----
-            { id: "gear-1", name: "Fused Devil Scythe", category: "Gear", price: 5800, rarity: "mythic", badge: "MYTHIC", desc: "Sabit iblis gabungan, attack & crit maksimal.", icon: "fa-skull-crossbones" },
-            { id: "gear-2", name: "Staff of Seven Jewels", category: "Gear", price: 2990, rarity: "legendary", badge: "LEGEND", desc: "Tongkat tujuh permata penambah magic power.", icon: "fa-wand-magic-sparkles" },
-            { id: "gear-3", name: "Gun Devil's Maw", category: "Gear", price: 2999, rarity: "mythic", badge: "MYTHIC", desc: "Senjata api jarak jauh dengan DPS brutal.", icon: "fa-crosshairs" },
-            { id: "gear-4", name: "Crossbow Armguard", category: "Gear", price: 2500, rarity: "rare", badge: "RARE", desc: "Pelindung lengan dengan panah otomatis.", icon: "fa-shield" },
-            { id: "gear-5", name: "Frostbite Katana", category: "Gear", price: 3500, rarity: "epic", badge: "EPIC", desc: "Katana es dengan efek slow pada musuh.", icon: "fa-khanda" },
-            { id: "gear-6", name: "Twin Devil Claws", category: "Gear", price: 2000, rarity: "legendary", badge: "LEGEND", desc: "Cakar kembar berkecepatan tebas tinggi.", icon: "fa-hand-fist" },
-            { id: "gear-7", name: "Gaara Sand Gourd", category: "Gear", price: 4000, rarity: "epic", badge: "EPIC", desc: "Guci pasir ikonik dengan pertahanan & attack area.", icon: "fa-hourglass-half" },
-            { id: "gear-8", name: "Ulquiorra Horn Helm", category: "Gear", price: 3200, rarity: "legendary", badge: "LEGEND", desc: "Helm tanduk ikonik penambah HP & attack.", icon: "fa-helmet-safety" }
+            { id: "gear-1", name: "Fused Devil Scythe", category: "Gear", price: 5800, rarity: "mythic", badge: "MYTHIC", desc: "Sabit iblis gabungan, attack & crit maksimal.", icon: "fa-skull-crossbones", status: "READY", stock: 15 },
+            { id: "gear-2", name: "Staff of Seven Jewels", category: "Gear", price: 2990, rarity: "legendary", badge: "LEGEND", desc: "Tongkat tujuh permata penambah magic power.", icon: "fa-wand-magic-sparkles", status: "READY", stock: 20 },
+            { id: "gear-3", name: "Gun Devil's Maw", category: "Gear", price: 2999, rarity: "mythic", badge: "MYTHIC", desc: "Senjata api jarak jauh dengan DPS brutal.", icon: "fa-crosshairs", status: "READY", stock: 20 },
+            { id: "gear-4", name: "Crossbow Armguard", category: "Gear", price: 2500, rarity: "rare", badge: "RARE", desc: "Pelindung lengan dengan panah otomatis.", icon: "fa-shield", status: "READY", stock: 30 },
+            { id: "gear-5", name: "Frostbite Katana", category: "Gear", price: 3500, rarity: "epic", badge: "EPIC", desc: "Katana es dengan efek slow pada musuh.", icon: "fa-khanda", status: "READY", stock: 25 },
+            { id: "gear-6", name: "Twin Devil Claws", category: "Gear", price: 2000, rarity: "legendary", badge: "LEGEND", desc: "Cakar kembar berkecepatan tebas tinggi.", icon: "fa-hand-fist", status: "READY", stock: 30 },
+            { id: "gear-7", name: "Gaara Sand Gourd", category: "Gear", price: 4000, rarity: "epic", badge: "EPIC", desc: "Guci pasir ikonik dengan pertahanan & attack area.", icon: "fa-hourglass-half", status: "READY", stock: 20 },
+            { id: "gear-8", name: "Ulquiorra Horn Helm", category: "Gear", price: 3200, rarity: "legendary", badge: "LEGEND", desc: "Helm tanduk ikonik penambah HP & attack.", icon: "fa-helmet-safety", status: "READY", stock: 25 }
         ];
 
         const RARITY_STYLES = {
+            divine:    { cardClass: "rarity-divine has-shimmer",    badgeBg: "bg-gradient-to-r from-[#38bdf8] to-[#e0f2fe] text-black", iconColor: "text-[#38bdf8]" },
+            secret:    { cardClass: "rarity-secret has-shimmer",    badgeBg: "bg-[#f43f5e] text-white", iconColor: "text-[#fb7185]" },
             mythic:    { cardClass: "rarity-mythic has-shimmer",    badgeBg: "bg-[#ff2e63] text-white", iconColor: "text-[#ff2e63]" },
             legendary: { cardClass: "rarity-legendary has-shimmer", badgeBg: "bg-[#fbbf24] text-black", iconColor: "text-[#fbbf24]" },
             epic:      { cardClass: "rarity-epic",                  badgeBg: "bg-[#a855f7] text-white", iconColor: "text-[#c084fc]" },
@@ -825,9 +843,9 @@
         // =========================================================================
         let activeCategory = "Passes";
         let searchQuery = "";
-        let cart = []; // [{ id, name, category, price, qty }]
+        let cart = [];
         let selectedPayment = PAYMENT_METHODS[0].id;
-        let appliedVoucher = null; // { code, discount, minPurchase, label }
+        let appliedVoucher = null;
 
         // =========================================================================
         // HELPER FUNCTIONS
@@ -843,6 +861,16 @@
                 .replace(/>/g, "&gt;")
                 .replace(/"/g, "&quot;")
                 .replace(/'/g, "&#39;");
+        }
+
+        function isOutOfStock(product) {
+            const st = String(product.status || "READY").trim().toUpperCase();
+            if (st === "HABIS" || st === "OUT" || st === "SOLDOUT") return true;
+            if (product.stock !== "" && product.stock !== undefined && product.stock !== null) {
+                const n = parseInt(String(product.stock).replace(/[^0-9]/g, ""), 10);
+                if (!Number.isNaN(n) && n <= 0) return true;
+            }
+            return false;
         }
 
         function showToast(message, type = "info") {
@@ -909,6 +937,8 @@
 
             const q = searchQuery.trim().toLowerCase();
             const filtered = PRODUCTS.filter((p) => {
+                const st = String(p.status || "READY").trim().toUpperCase();
+                if (st === "HIDE" || st === "FALSE") return false;
                 const matchCat = q ? true : p.category === activeCategory;
                 const matchSearch = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || (p.desc || "").toLowerCase().includes(q);
                 return matchCat && matchSearch;
@@ -927,34 +957,49 @@
             emptyState.classList.add("hidden");
             grid.innerHTML = filtered.map((p) => {
                 const r = RARITY_STYLES[p.rarity] || RARITY_STYLES.common;
+                const out = isOutOfStock(p);
                 const inCart = cart.find((c) => c.id === p.id);
-                const badgeText = p.badge || p.rarity.toUpperCase();
+                const badgeText = out ? "STOK HABIS" : (p.badge || p.rarity.toUpperCase());
+                const badgeClass = out ? "bg-slate-700 text-slate-200" : r.badgeBg;
 
-                const actionHtml = inCart
-                    ? `
+                let actionHtml;
+                if (out) {
+                    actionHtml = `
+                        <button type="button" disabled class="pixel-btn px-3.5 py-2 bg-slate-700 text-slate-300 font-pixel text-[9px] flex items-center gap-1.5 cursor-not-allowed opacity-80">
+                            <i class="fa-solid fa-ban"></i> HABIS
+                        </button>
+                    `;
+                } else if (inCart) {
+                    actionHtml = `
                         <div class="flex items-center gap-1.5">
                             <button type="button" data-action="dec" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#ff2e63] hover:bg-[#ff4d79] text-white font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Kurangi">-</button>
                             <span class="min-w-[28px] text-center font-silk text-sm font-bold text-[#fbbf24]">${inCart.qty}</span>
                             <button type="button" data-action="inc" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#10b981] hover:bg-[#34d399] text-black font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Tambah">+</button>
                         </div>
-                    `
-                    : `
+                    `;
+                } else {
+                    actionHtml = `
                         <button type="button" data-action="add" data-id="${escapeHtml(p.id)}" class="pixel-btn px-3.5 py-2 bg-[#a855f7] hover:bg-[#c084fc] text-white font-pixel text-[9px] flex items-center gap-1.5 cursor-pointer">
                             <i class="fa-solid fa-plus"></i> BELI
                         </button>
                     `;
+                }
+
+                const stockText = out
+                    ? `<span class="text-[#ff2e63]">• Stok Habis</span>`
+                    : (p.stock !== "" && p.stock !== undefined && p.stock !== null ? `<span class="text-[#34d399]">• Stok: ${escapeHtml(p.stock)}</span>` : "");
 
                 return `
-                    <article class="pixel-card ${r.cardClass} p-4 flex flex-col justify-between gap-3 ${animate ? "tab-fade-in" : ""}">
+                    <article class="pixel-card ${r.cardClass} p-4 flex flex-col justify-between gap-3 ${out ? "opacity-75" : ""} ${animate ? "tab-fade-in" : ""}">
                         <div class="space-y-2.5">
                             <div class="flex items-start justify-between gap-2">
                                 <div class="w-11 h-11 bg-[#09061a] border-2 border-[#3b2d6b] shadow-[2px_2px_0_#000] flex items-center justify-center shrink-0">
                                     <i class="fa-solid ${escapeHtml(p.icon || "fa-gem")} ${r.iconColor} text-lg"></i>
                                 </div>
-                                <span class="pixel-badge ${r.badgeBg} shrink-0">${escapeHtml(badgeText)}</span>
+                                <span class="pixel-badge ${badgeClass} shrink-0">${escapeHtml(badgeText)}</span>
                             </div>
                             <div>
-                                <p class="font-silk text-[10px] text-slate-400 uppercase tracking-wide">${escapeHtml(p.category)}</p>
+                                <p class="font-silk text-[10px] text-slate-400 uppercase tracking-wide">${escapeHtml(p.category)} ${stockText}</p>
                                 <h3 class="font-silk text-sm font-bold text-white leading-snug mt-0.5">${escapeHtml(p.name)}</h3>
                                 <p class="text-xs text-slate-400 mt-1 leading-relaxed">${escapeHtml(p.desc || "Via Gift / Trade In-Game")}</p>
                             </div>
@@ -981,7 +1026,7 @@
 
         function addToCart(id) {
             const product = PRODUCTS.find((p) => p.id === id);
-            if (!product) return;
+            if (!product || isOutOfStock(product)) return;
             const existing = cart.find((c) => c.id === id);
             if (existing) existing.qty += 1;
             else cart.push({ id: product.id, name: product.name, category: product.category, price: product.price, qty: 1 });
@@ -1229,40 +1274,62 @@
         }
 
         // =========================================================================
-        // OPSIONAL: LIVE SYNC GOOGLE SHEETS CSV
+        // OPSIONAL: LIVE SYNC GOOGLE SHEETS CSV (MENDUKUNG 5 TAB TERPISAH)
         // =========================================================================
-        async function loadProductsFromSheet() {
-            if (!STORE_CONFIG.googleSheetsCsvUrl) return;
-            try {
-                // Cache-busting agar fetch CSV Google Sheets selalu menarik data terbaru
-                const sep = STORE_CONFIG.googleSheetsCsvUrl.includes("?") ? "&" : "?";
-                const url = `${STORE_CONFIG.googleSheetsCsvUrl}${sep}_t=${Date.now()}`;
-                const res = await fetch(url, { cache: "no-store" });
-                if (!res.ok) return;
-                const text = await res.text();
-                const rows = text.split(/\r?\n/).filter((r) => r.trim());
-                if (rows.length < 2) return;
-                const headers = rows[0].split(",").map((h) => h.trim().toLowerCase());
-                const parsed = [];
-                for (let i = 1; i < rows.length; i++) {
-                    const cols = rows[i].split(",").map((c) => c.trim().replace(/^"|"$/g, ""));
-                    const obj = {};
-                    headers.forEach((h, idx) => { obj[h] = cols[idx] || ""; });
-                    if (obj.id && obj.name && obj.price) {
-                        parsed.push({
-                            id: obj.id,
-                            name: obj.name,
-                            category: obj.category || "Passes",
-                            price: parseInt(obj.price.replace(/[^0-9]/g, ""), 10) || 0,
-                            rarity: (obj.rarity || "rare").toLowerCase(),
-                            badge: obj.badge || "",
-                            desc: obj.desc || "Via Gift / Trade In-Game",
-                            icon: obj.icon || "fa-gem"
-                        });
-                    }
+        function parseProductsCsv(text, defaultCategory = "Passes") {
+            const rows = text.split(/\r?\n/).filter((r) => r.trim());
+            if (rows.length < 2) return [];
+            const headers = rows[0].split(",").map((h) => h.trim().toLowerCase());
+            const parsed = [];
+            for (let i = 1; i < rows.length; i++) {
+                const cols = rows[i].split(",").map((c) => c.trim().replace(/^"|"$/g, ""));
+                const obj = {};
+                headers.forEach((h, idx) => { obj[h] = cols[idx] || ""; });
+                if (obj.id && obj.name && obj.price) {
+                    const rowStatus = String(obj.status || "READY").trim().toUpperCase();
+                    if (rowStatus === "HIDE" || rowStatus === "FALSE") continue;
+                    parsed.push({
+                        id: obj.id,
+                        name: obj.name,
+                        category: obj.category || defaultCategory,
+                        price: parseInt(obj.price.replace(/[^0-9]/g, ""), 10) || 0,
+                        rarity: (obj.rarity || "rare").toLowerCase(),
+                        badge: obj.badge || "",
+                        desc: obj.desc || "Via Gift / Trade In-Game",
+                        icon: obj.icon || "fa-gem",
+                        status: rowStatus,
+                        stock: obj.stock !== undefined ? obj.stock : ""
+                    });
                 }
-                if (parsed.length > 0) {
-                    PRODUCTS = parsed;
+            }
+            return parsed;
+        }
+
+        async function loadProductsFromSheet() {
+            const entries = Object.entries(STORE_CONFIG.sheetUrls || {}).filter(([, url]) => Boolean(url && url.trim()));
+            const hasSplitSheets = entries.length > 0;
+            if (!hasSplitSheets && !STORE_CONFIG.googleSheetsCsvUrl) return;
+
+            try {
+                let merged = [];
+                if (hasSplitSheets) {
+                    const results = await Promise.all(entries.map(async ([catName, rawUrl]) => {
+                        const sep = rawUrl.includes("?") ? "&" : "?";
+                        const res = await fetch(`${rawUrl}${sep}_t=${Date.now()}`, { cache: "no-store" });
+                        if (!res.ok) return [];
+                        return parseProductsCsv(await res.text(), catName);
+                    }));
+                    merged = results.flat();
+                } else {
+                    const sep = STORE_CONFIG.googleSheetsCsvUrl.includes("?") ? "&" : "?";
+                    const url = `${STORE_CONFIG.googleSheetsCsvUrl}${sep}_t=${Date.now()}`;
+                    const res = await fetch(url, { cache: "no-store" });
+                    if (!res.ok) return;
+                    merged = parseProductsCsv(await res.text(), "Passes");
+                }
+
+                if (merged.length > 0) {
+                    PRODUCTS = merged;
                     document.getElementById("sheetSyncBadge")?.classList.remove("hidden");
                     renderProducts(true);
                 }
@@ -1432,7 +1499,8 @@
             syncCartUI();
             loadProductsFromSheet();
 
-            if (STORE_CONFIG.googleSheetsCsvUrl && STORE_CONFIG.autoRefreshSeconds > 0) {
+            const hasAnySheetUrl = Boolean(STORE_CONFIG.googleSheetsCsvUrl) || Object.values(STORE_CONFIG.sheetUrls || {}).some((u) => Boolean(u && u.trim()));
+            if (hasAnySheetUrl && STORE_CONFIG.autoRefreshSeconds > 0) {
                 setInterval(() => {
                     loadProductsFromSheet();
                 }, STORE_CONFIG.autoRefreshSeconds * 1000);
