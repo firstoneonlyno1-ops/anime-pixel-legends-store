@@ -11,6 +11,10 @@
     <meta name="author" content="Anime Pixel Legends Store">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0b0b18">
+    <!-- Anti-Cache Meta Tags agar browser selalu memuat versi terbaru -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
     <link rel="canonical" href="https://yourdomain.com/">
 
     <!-- Open Graph / Facebook / WhatsApp Preview -->
@@ -1230,7 +1234,10 @@
         async function loadProductsFromSheet() {
             if (!STORE_CONFIG.googleSheetsCsvUrl) return;
             try {
-                const res = await fetch(STORE_CONFIG.googleSheetsCsvUrl);
+                // Cache-busting agar fetch CSV Google Sheets selalu menarik data terbaru
+                const sep = STORE_CONFIG.googleSheetsCsvUrl.includes("?") ? "&" : "?";
+                const url = `${STORE_CONFIG.googleSheetsCsvUrl}${sep}_t=${Date.now()}`;
+                const res = await fetch(url, { cache: "no-store" });
                 if (!res.ok) return;
                 const text = await res.text();
                 const rows = text.split(/\r?\n/).filter((r) => r.trim());
