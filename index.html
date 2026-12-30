@@ -29,7 +29,7 @@
     <!-- Twitter Card Preview -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Anime Pixel Legends Store — Top Up Gamepass, Heroes, Pets & Gear Termurah">
-    <meta name="twitter:description" content="Beli Gamepass, Heroes, Pets & Gear Anime Pixel Legends termurah. Online 24/7, Fast Respond, Voucher HERO2000 & PIXEL5000!">
+    <meta name="twitter:description" content="Beli Gamepass, Heroes, Pets & Gear Anime Pixel Legends termurah. Online 24/7, Fast Respond, Proses Cepat Via Gift & Trade!">
     <meta name="twitter:image" content="https://placehold.co/1200x630/0b081b/fbbf24?text=Anime+Pixel+Legends+Store">
 
     <!-- Favicon SVG Data URI (Bebas 404) -->
@@ -396,11 +396,9 @@
     <div class="relative z-40 bg-[#071a14] border-b-2 border-[#10b981] text-[#6ee7b7] py-1.5 ticker-wrap" aria-label="Status toko">
         <div class="ticker-track font-silk text-[11px] font-bold tracking-wide">
             <span class="inline-flex items-center gap-2"><span class="live-dot"></span> ⚡ STATUS: ONLINE 24/7 • Rata-rata Pengiriman 1-5 Menit • Trade &amp; Gift In-Game</span>
-            <span class="text-[#fbbf24]">★ PROMO VOUCHER: HERO2000 (-Rp 2.000) &amp; PIXEL5000 (-Rp 5.000)</span>
             <span class="text-[#22d3ee]">⚔ Pembayaran Lengkap: QRIS • DANA • OVO • GoPay • BCA • SeaBank • Mandiri</span>
             <!-- Duplicate for seamless loop -->
             <span class="inline-flex items-center gap-2"><span class="live-dot"></span> ⚡ STATUS: ONLINE 24/7 • Rata-rata Pengiriman 1-5 Menit • Trade &amp; Gift In-Game</span>
-            <span class="text-[#fbbf24]">★ PROMO VOUCHER: HERO2000 (-Rp 2.000) &amp; PIXEL5000 (-Rp 5.000)</span>
             <span class="text-[#22d3ee]">⚔ Pembayaran Lengkap: QRIS • DANA • OVO • GoPay • BCA • SeaBank • Mandiri</span>
         </div>
     </div>
@@ -469,9 +467,7 @@
                         UPGRADE <span class="text-[#22d3ee]">HERO</span> &amp; <span class="text-[#fbbf24]">GEAR</span> KAMU!
                     </h2>
                     <p class="text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
-                        Toko item &amp; gamepass <strong class="text-white">Anime Pixel Legends</strong> terpercaya. Pengiriman cepat via <strong class="text-[#34d399]">Gift / Trade In-Game</strong>. Gunakan voucher
-                        <span class="font-silk text-[#22d3ee] font-bold">HERO2000</span> atau
-                        <span class="font-silk text-[#fbbf24] font-bold">PIXEL5000</span> saat checkout!
+                        Toko item &amp; gamepass <strong class="text-white">Anime Pixel Legends</strong> terpercaya. Pengiriman cepat via <strong class="text-[#34d399]">Gift / Trade In-Game</strong>. Online 24/7 &amp; Fast Respond!
                     </p>
                     <!-- Quick Jump Buttons -->
                     <div class="flex flex-wrap gap-2 pt-1">
@@ -546,9 +542,6 @@
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#a855f7] border border-black"></span> EPIC</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#22d3ee] border border-black"></span> RARE</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 bg-[#10b981] border border-black"></span> COMMON</span>
-                <span id="sheetSyncBadge" class="hidden inline-flex items-center gap-1 text-[#10b981]">
-                    <i class="fa-solid fa-cloud-arrow-down"></i> LIVE CSV
-                </span>
             </div>
         </div>
 
@@ -640,27 +633,6 @@
                         </p>
                     </div>
 
-                    <!-- Promo Voucher -->
-                    <div class="space-y-2">
-                        <label for="voucherInput" class="block font-silk text-xs text-white">
-                            Kode Voucher Promo
-                        </label>
-                        <div class="flex gap-2">
-                            <input id="voucherInput" type="text" placeholder="HERO2000 / PIXEL5000" class="pixel-input flex-1 px-3 py-2.5 text-sm text-white uppercase placeholder:normal-case placeholder-slate-500">
-                            <button id="applyVoucherBtn" type="button" class="pixel-btn px-4 py-2.5 bg-[#fbbf24] hover:bg-[#fcd34d] text-black font-pixel text-[9px] cursor-pointer shrink-0">
-                                PAKAI
-                            </button>
-                        </div>
-                        <div id="voucherFeedback" class="hidden text-xs px-3 py-2 flex items-center justify-between gap-2 border-2 border-black shadow-[2px_2px_0_#000]">
-                            <span id="voucherFeedbackText"></span>
-                            <button id="removeVoucherBtn" type="button" class="hidden underline text-[#ff2e63] font-bold cursor-pointer shrink-0">Hapus</button>
-                        </div>
-                        <p class="text-[11px] text-slate-400 font-silk leading-relaxed">
-                            <span class="text-[#22d3ee]">HERO2000</span> (-Rp 2.000, min Rp 15.000)<br>
-                            <span class="text-[#fbbf24]">PIXEL5000</span> (-Rp 5.000, min Rp 50.000)
-                        </p>
-                    </div>
-
                     <!-- Payment Method Selector -->
                     <div class="space-y-2">
                         <h3 class="font-silk text-xs text-white">Metode Pembayaran</h3>
@@ -672,10 +644,6 @@
                         <div class="flex justify-between text-slate-300 font-medium">
                             <span>Subtotal</span>
                             <span id="summarySubtotal" class="font-silk">Rp 0</span>
-                        </div>
-                        <div id="summaryDiscountRow" class="hidden flex justify-between text-[#10b981] font-medium">
-                            <span id="summaryDiscountLabel">Diskon</span>
-                            <span id="summaryDiscount" class="font-silk">- Rp 0</span>
                         </div>
                         <div class="border-t-2 border-dashed border-[#3b2d6b] pt-2.5 mt-1 flex justify-between items-center">
                             <span class="font-pixel text-[10px] text-white">TOTAL</span>
@@ -747,11 +715,6 @@
                 "Gear": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRLNzY4ZHjU_Bg8uFKHUYx-9Y8FtazlFuxdpR1bRmXEKJBXnIYSz9D6BM8H7EMMQ3Ieb2_uO9dJrAal/pub?gid=1523148473&single=true&output=csv"
             },
             autoRefreshSeconds: 60 // Interval auto-refresh katalog CSV (detik)
-        };
-
-        const VOUCHERS = {
-            HERO2000: { discount: 2000, minPurchase: 15000, label: "Diskon HERO2000" },
-            PIXEL5000: { discount: 5000, minPurchase: 50000, label: "Diskon PIXEL5000" }
         };
 
         const PAYMENT_METHODS = [
@@ -845,7 +808,6 @@
         let searchQuery = "";
         let cart = [];
         let selectedPayment = PAYMENT_METHODS[0].id;
-        let appliedVoucher = null;
 
         // =========================================================================
         // HELPER FUNCTIONS
@@ -864,12 +826,9 @@
         }
 
         function isOutOfStock(product) {
-            const st = String(product.status || "READY").trim().toUpperCase();
-            if (st === "HABIS" || st === "OUT" || st === "SOLDOUT") return true;
-            if (product.stock !== "" && product.stock !== undefined && product.stock !== null) {
-                const n = parseInt(String(product.stock).replace(/[^0-9]/g, ""), 10);
-                if (!Number.isNaN(n) && n <= 0) return true;
-            }
+            const st = String(product?.status || "READY").trim().toUpperCase();
+            if (st === "HABIS" || st === "EMPTY" || st === "OUT" || st === "SOLD") return true;
+            if (product?.stock !== undefined && product?.stock !== "" && Number(product.stock) === 0) return true;
             return false;
         }
 
@@ -878,50 +837,44 @@
             if (!container) return;
             const toast = document.createElement("div");
             const colorClass = type === "success"
-                ? "bg-[#06241a] border-[#10b981] text-[#6ee7b7]"
+                ? "bg-[#06241a] border-[#10b981] text-[#34d399]"
                 : type === "error"
-                    ? "bg-[#2a0914] border-[#ff2e63] text-[#fda4af]"
+                    ? "bg-[#2a0814] border-[#ff2e63] text-[#ff8fab]"
                     : "bg-[#110d24] border-[#22d3ee] text-[#67e8f9]";
-            toast.className = `pointer-events-auto border-2 shadow-[3px_3px_0_#000] px-3.5 py-2.5 font-silk text-[11px] font-bold flex items-center gap-2 ${colorClass}`;
-            toast.innerHTML = `<i class="fa-solid ${type === "success" ? "fa-check" : type === "error" ? "fa-triangle-exclamation" : "fa-bolt"}"></i><span>${escapeHtml(message)}</span>`;
+            toast.className = `pointer-events-auto border-2 px-3 py-2 shadow-[3px_3px_0_#000] font-silk text-xs ${colorClass}`;
+            toast.textContent = message;
             container.appendChild(toast);
             setTimeout(() => {
                 toast.remove();
-            }, 2400);
+            }, 2500);
         }
 
         function spawnPixelParticles() {
-            const container = document.getElementById("pixelParticles");
-            if (!container) return;
+            const wrap = document.getElementById("pixelParticles");
+            if (!wrap) return;
             const colors = ["#a855f7", "#22d3ee", "#fbbf24", "#ff2e63", "#10b981"];
-            const count = 20;
-            for (let i = 0; i < count; i++) {
+            wrap.innerHTML = "";
+            for (let i = 0; i < 18; i++) {
                 const dot = document.createElement("span");
                 dot.className = "pixel-particle";
-                const size = Math.random() > 0.5 ? 4 : 6;
-                dot.style.width = size + "px";
-                dot.style.height = size + "px";
-                dot.style.left = Math.random() * 100 + "%";
+                dot.style.left = `${Math.random() * 100}%`;
                 dot.style.backgroundColor = colors[i % colors.length];
-                dot.style.animationDuration = (9 + Math.random() * 12) + "s";
-                dot.style.animationDelay = (Math.random() * 10) + "s";
-                container.appendChild(dot);
+                dot.style.animationDuration = `${8 + Math.random() * 10}s`;
+                dot.style.animationDelay = `${Math.random() * 8}s`;
+                wrap.appendChild(dot);
             }
         }
 
-        // =========================================================================
-        // RENDER TABS & PRODUK
-        // =========================================================================
         function renderTabs() {
             const container = document.getElementById("categoryTabs");
             if (!container) return;
             container.innerHTML = CATEGORIES.map((cat) => {
                 const isActive = activeCategory === cat.id;
                 const cls = isActive
-                    ? "bg-[#fbbf24] text-black border-black shadow-[3px_3px_0_#000]"
-                    : "bg-[#110d24] text-slate-300 border-[#3b2d6b] hover:border-[#a855f7] hover:text-white";
+                    ? "bg-[#fbbf24] text-black border-black"
+                    : "bg-[#110d24] text-slate-300 border-[#3b2d6b] hover:border-[#fbbf24]";
                 return `
-                    <button type="button" data-category="${escapeHtml(cat.id)}" class="tab-btn pixel-btn shrink-0 px-3.5 py-2.5 flex items-center gap-2 font-pixel text-[9px] cursor-pointer ${cls}">
+                    <button type="button" data-category="${escapeHtml(cat.id)}" class="tab-btn pixel-btn shrink-0 px-3.5 py-2 font-silk text-xs font-bold flex items-center gap-2 cursor-pointer ${cls}">
                         <i class="fa-solid ${cat.icon}"></i>
                         <span>${escapeHtml(cat.label)}</span>
                     </button>
@@ -929,84 +882,88 @@
             }).join("");
         }
 
-        function renderProducts(animate) {
+        function renderProducts(withAnimation = false) {
             const grid = document.getElementById("productGrid");
             const emptyState = document.getElementById("emptyState");
             const countText = document.getElementById("catalogCountText");
-            if (!grid || !emptyState || !countText) return;
+            if (!grid || !emptyState) return;
 
             const q = searchQuery.trim().toLowerCase();
-            const filtered = PRODUCTS.filter((p) => {
+            const visible = PRODUCTS.filter((p) => {
                 const st = String(p.status || "READY").trim().toUpperCase();
                 if (st === "HIDE" || st === "FALSE") return false;
-                const matchCat = q ? true : p.category === activeCategory;
-                const matchSearch = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || (p.desc || "").toLowerCase().includes(q);
-                return matchCat && matchSearch;
+                if (q) {
+                    return (
+                        String(p.name || "").toLowerCase().includes(q) ||
+                        String(p.desc || "").toLowerCase().includes(q) ||
+                        String(p.category || "").toLowerCase().includes(q)
+                    );
+                }
+                return p.category === activeCategory;
             });
 
-            countText.textContent = q
-                ? `Ditemukan ${filtered.length} item untuk "${searchQuery.trim()}"`
-                : `Menampilkan ${filtered.length} item di [${activeCategory}]`;
+            if (countText) {
+                countText.textContent = q
+                    ? `Hasil pencarian "${searchQuery.trim()}": ${visible.length} item`
+                    : `${activeCategory}: ${visible.length} item tersedia`;
+            }
 
-            if (filtered.length === 0) {
+            if (visible.length === 0) {
                 grid.innerHTML = "";
                 emptyState.classList.remove("hidden");
                 return;
             }
 
             emptyState.classList.add("hidden");
-            grid.innerHTML = filtered.map((p) => {
-                const r = RARITY_STYLES[p.rarity] || RARITY_STYLES.common;
+            grid.className = `grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4${withAnimation ? " tab-fade-in" : ""}`;
+
+            grid.innerHTML = visible.map((p) => {
+                const style = RARITY_STYLES[String(p.rarity || "common").toLowerCase()] || RARITY_STYLES.common;
                 const out = isOutOfStock(p);
                 const inCart = cart.find((c) => c.id === p.id);
-                const badgeText = out ? "STOK HABIS" : (p.badge || p.rarity.toUpperCase());
-                const badgeClass = out ? "bg-slate-700 text-slate-200" : r.badgeBg;
-
-                let actionHtml;
-                if (out) {
-                    actionHtml = `
-                        <button type="button" disabled class="pixel-btn px-3.5 py-2 bg-slate-700 text-slate-300 font-pixel text-[9px] flex items-center gap-1.5 cursor-not-allowed opacity-80">
-                            <i class="fa-solid fa-ban"></i> HABIS
-                        </button>
-                    `;
-                } else if (inCart) {
-                    actionHtml = `
-                        <div class="flex items-center gap-1.5">
-                            <button type="button" data-action="dec" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#ff2e63] hover:bg-[#ff4d79] text-white font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Kurangi">-</button>
-                            <span class="min-w-[28px] text-center font-silk text-sm font-bold text-[#fbbf24]">${inCart.qty}</span>
-                            <button type="button" data-action="inc" data-id="${escapeHtml(p.id)}" class="pixel-btn w-9 h-9 bg-[#10b981] hover:bg-[#34d399] text-black font-pixel text-[10px] flex items-center justify-center cursor-pointer" aria-label="Tambah">+</button>
-                        </div>
-                    `;
-                } else {
-                    actionHtml = `
-                        <button type="button" data-action="add" data-id="${escapeHtml(p.id)}" class="pixel-btn px-3.5 py-2 bg-[#a855f7] hover:bg-[#c084fc] text-white font-pixel text-[9px] flex items-center gap-1.5 cursor-pointer">
-                            <i class="fa-solid fa-plus"></i> BELI
-                        </button>
-                    `;
-                }
-
-                const stockText = out
-                    ? `<span class="text-[#ff2e63]">• Stok Habis</span>`
-                    : (p.stock !== "" && p.stock !== undefined && p.stock !== null ? `<span class="text-[#34d399]">• Stok: ${escapeHtml(p.stock)}</span>` : "");
+                const badgeLabel = p.badge || String(p.rarity || "ITEM").toUpperCase();
+                const stockInfo = p.stock !== undefined && p.stock !== "" ? `Stok: ${escapeHtml(p.stock)}` : "Ready";
 
                 return `
-                    <article class="pixel-card ${r.cardClass} p-4 flex flex-col justify-between gap-3 ${out ? "opacity-75" : ""} ${animate ? "tab-fade-in" : ""}">
-                        <div class="space-y-2.5">
+                    <article class="pixel-card ${style.cardClass} p-4 flex flex-col justify-between gap-4">
+                        <div class="space-y-3">
                             <div class="flex items-start justify-between gap-2">
-                                <div class="w-11 h-11 bg-[#09061a] border-2 border-[#3b2d6b] shadow-[2px_2px_0_#000] flex items-center justify-center shrink-0">
-                                    <i class="fa-solid ${escapeHtml(p.icon || "fa-gem")} ${r.iconColor} text-lg"></i>
+                                <div class="w-11 h-11 bg-[#09061a] border-2 border-black shadow-[2px_2px_0_#000] flex items-center justify-center shrink-0">
+                                    <i class="fa-solid ${escapeHtml(p.icon || "fa-gem")} text-xl ${style.iconColor}"></i>
                                 </div>
-                                <span class="pixel-badge ${badgeClass} shrink-0">${escapeHtml(badgeText)}</span>
+                                <div class="flex flex-col items-end gap-1">
+                                    <span class="pixel-badge ${style.badgeBg}">${escapeHtml(badgeLabel)}</span>
+                                    ${out
+                                        ? `<span class="pixel-badge bg-[#ff2e63] text-white">STOK HABIS</span>`
+                                        : `<span class="font-silk text-[10px] text-[#34d399]">${stockInfo}</span>`}
+                                </div>
                             </div>
                             <div>
-                                <p class="font-silk text-[10px] text-slate-400 uppercase tracking-wide">${escapeHtml(p.category)} ${stockText}</p>
-                                <h3 class="font-silk text-sm font-bold text-white leading-snug mt-0.5">${escapeHtml(p.name)}</h3>
+                                <h3 class="font-silk text-sm font-bold text-white leading-snug">${escapeHtml(p.name)}</h3>
                                 <p class="text-xs text-slate-400 mt-1 leading-relaxed">${escapeHtml(p.desc || "Via Gift / Trade In-Game")}</p>
                             </div>
                         </div>
+
                         <div class="pt-3 border-t-2 border-dashed border-[#3b2d6b] flex items-center justify-between gap-2">
                             <span class="font-silk text-base font-bold text-[#fbbf24]">${formatRupiah(p.price)}</span>
-                            ${actionHtml}
+                            ${out ? `
+                                <button type="button" disabled class="pixel-btn px-3 py-2 bg-slate-800 text-slate-500 font-pixel text-[9px] cursor-not-allowed">
+                                    HABIS
+                                </button>
+                            ` : inCart ? `
+                                <div class="flex items-center gap-1.5">
+                                    <button type="button" data-action="dec" data-id="${escapeHtml(p.id)}" class="pixel-btn w-7 h-7 bg-[#1b143b] hover:bg-[#271d52] text-white text-xs font-bold cursor-pointer">-</button>
+                                    <input type="number" min="0" value="${inCart.qty}" data-qty-input="true" data-id="${escapeHtml(p.id)}" class="pixel-input w-12 h-7 text-center font-silk text-xs text-white px-1" aria-label="Jumlah ${escapeHtml(p.name)}">
+                                    <button type="button" data-action="inc" data-id="${escapeHtml(p.id)}" class="pixel-btn w-7 h-7 bg-[#10b981] hover:bg-[#34d399] text-black text-xs font-bold cursor-pointer">+</button>
+                                </div>
+                            ` : `
+                                <div class="flex items-center gap-1.5">
+                                    <input type="number" min="1" value="1" data-add-qty="${escapeHtml(p.id)}" class="pixel-input w-12 h-8 text-center font-silk text-xs text-white px-1" aria-label="Jumlah beli ${escapeHtml(p.name)}">
+                                    <button type="button" data-action="add" data-id="${escapeHtml(p.id)}" class="pixel-btn px-3 py-2 bg-[#10b981] hover:bg-[#34d399] text-black font-pixel text-[9px] cursor-pointer">
+                                        BELI
+                                    </button>
+                                </div>
+                            `}
                         </div>
                     </article>
                 `;
@@ -1014,7 +971,7 @@
         }
 
         // =========================================================================
-        // KERANJANG & CHECKOUT
+        // KERANJANG BELANJA
         // =========================================================================
         function getCartSubtotal() {
             return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
@@ -1024,13 +981,27 @@
             return cart.reduce((sum, item) => sum + item.qty, 0);
         }
 
-        function addToCart(id) {
+        function addToCart(id, qty = 1) {
             const product = PRODUCTS.find((p) => p.id === id);
             if (!product || isOutOfStock(product)) return;
+            const amount = Math.max(1, parseInt(qty, 10) || 1);
             const existing = cart.find((c) => c.id === id);
-            if (existing) existing.qty += 1;
-            else cart.push({ id: product.id, name: product.name, category: product.category, price: product.price, qty: 1 });
-            showToast(`${product.name} masuk bag!`, "success");
+            if (existing) existing.qty += amount;
+            else cart.push({ id: product.id, name: product.name, category: product.category, price: product.price, qty: amount });
+            showToast(`${product.name} (x${amount}) masuk bag!`, "success");
+            syncCartUI();
+            renderProducts(false);
+        }
+
+        function setCartQty(id, newQty) {
+            const idx = cart.findIndex((c) => c.id === id);
+            if (idx === -1) return;
+            const parsed = parseInt(newQty, 10);
+            if (Number.isNaN(parsed) || parsed <= 0) {
+                cart.splice(idx, 1);
+            } else {
+                cart[idx].qty = parsed;
+            }
             syncCartUI();
             renderProducts(false);
         }
@@ -1052,61 +1023,9 @@
 
         function clearCart() {
             cart = [];
-            appliedVoucher = null;
-            const vInput = document.getElementById("voucherInput");
-            if (vInput) vInput.value = "";
-            hideVoucherFeedback();
             syncCartUI();
             renderProducts(false);
             showToast("Keranjang dikosongkan", "info");
-        }
-
-        function showVoucherFeedback(text, isSuccess) {
-            const box = document.getElementById("voucherFeedback");
-            const textEl = document.getElementById("voucherFeedbackText");
-            const removeBtn = document.getElementById("removeVoucherBtn");
-            if (!box || !textEl || !removeBtn) return;
-            box.classList.remove("hidden", "bg-[#06241a]", "text-[#34d399]", "bg-[#2a0914]", "text-[#fda4af]");
-            if (isSuccess) {
-                box.classList.add("bg-[#06241a]", "text-[#34d399]");
-                removeBtn.classList.remove("hidden");
-            } else {
-                box.classList.add("bg-[#2a0914]", "text-[#fda4af]");
-                removeBtn.classList.add("hidden");
-            }
-            textEl.textContent = text;
-        }
-
-        function hideVoucherFeedback() {
-            const box = document.getElementById("voucherFeedback");
-            if (box) box.classList.add("hidden");
-        }
-
-        function applyVoucher() {
-            const input = document.getElementById("voucherInput");
-            if (!input) return;
-            const code = input.value.trim().toUpperCase();
-            if (!code) {
-                showVoucherFeedback("Masukkan kode voucher terlebih dahulu.", false);
-                return;
-            }
-            const voucher = VOUCHERS[code];
-            if (!voucher) {
-                appliedVoucher = null;
-                showVoucherFeedback(`Voucher "${code}" tidak valid.`, false);
-                syncCartUI();
-                return;
-            }
-            const subtotal = getCartSubtotal();
-            if (subtotal < voucher.minPurchase) {
-                appliedVoucher = null;
-                showVoucherFeedback(`Minimal belanja ${formatRupiah(voucher.minPurchase)} untuk ${code}.`, false);
-                syncCartUI();
-                return;
-            }
-            appliedVoucher = { code, ...voucher };
-            showVoucherFeedback(`Voucher ${code} berhasil dipakai! (-${formatRupiah(voucher.discount)})`, true);
-            syncCartUI();
         }
 
         function renderPaymentMethods() {
@@ -1129,14 +1048,7 @@
         function syncCartUI() {
             const totalQty = getCartTotalQty();
             const subtotal = getCartSubtotal();
-
-            if (appliedVoucher && subtotal < appliedVoucher.minPurchase) {
-                appliedVoucher = null;
-                showVoucherFeedback("Subtotal kurang dari syarat voucher, voucher dilepas.", false);
-            }
-
-            const discount = appliedVoucher ? appliedVoucher.discount : 0;
-            const total = Math.max(0, subtotal - discount);
+            const total = subtotal;
 
             const badge = document.getElementById("cartBadge");
             if (badge) badge.textContent = String(totalQty);
@@ -1180,7 +1092,7 @@
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
                         <button type="button" data-cart-action="dec" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#1b143b] hover:bg-[#271d52] text-white text-xs font-bold cursor-pointer">-</button>
-                        <span class="min-w-[20px] text-center font-silk text-xs text-white">${item.qty}</span>
+                        <input type="number" min="0" value="${item.qty}" data-cart-qty-input="true" data-id="${escapeHtml(item.id)}" class="pixel-input w-12 h-7 text-center font-silk text-xs text-white px-1" aria-label="Jumlah ${escapeHtml(item.name)} di keranjang">
                         <button type="button" data-cart-action="inc" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#10b981] hover:bg-[#34d399] text-black text-xs font-bold cursor-pointer">+</button>
                         <button type="button" data-cart-action="remove" data-id="${escapeHtml(item.id)}" class="pixel-btn w-7 h-7 bg-[#ff2e63] hover:bg-[#ff4d79] text-white text-xs cursor-pointer" aria-label="Hapus item">
                             <i class="fa-solid fa-trash-can"></i>
@@ -1190,21 +1102,9 @@
             `).join("");
 
             const subEl = document.getElementById("summarySubtotal");
-            const discRow = document.getElementById("summaryDiscountRow");
-            const discLabel = document.getElementById("summaryDiscountLabel");
-            const discEl = document.getElementById("summaryDiscount");
             const totalEl = document.getElementById("summaryTotal");
 
             if (subEl) subEl.textContent = formatRupiah(subtotal);
-            if (discRow && discLabel && discEl) {
-                if (discount > 0 && appliedVoucher) {
-                    discRow.classList.remove("hidden");
-                    discLabel.textContent = `Voucher (${appliedVoucher.code})`;
-                    discEl.textContent = `- ${formatRupiah(discount)}`;
-                } else {
-                    discRow.classList.add("hidden");
-                }
-            }
             if (totalEl) totalEl.textContent = formatRupiah(total);
         }
 
@@ -1242,8 +1142,7 @@
             if (errorEl) errorEl.classList.add("hidden");
 
             const subtotal = getCartSubtotal();
-            const discount = appliedVoucher ? appliedVoucher.discount : 0;
-            const total = Math.max(0, subtotal - discount);
+            const total = subtotal;
 
             const itemsLines = cart.map((item, idx) =>
                 `${idx + 1}. ${item.name} (${item.category}) x${item.qty} = ${formatRupiah(item.price * item.qty)}`
@@ -1258,17 +1157,12 @@
                 `Daftar Item:`,
                 itemsLines,
                 `------------------------`,
-                `Subtotal: ${formatRupiah(subtotal)}`
+                `Subtotal: ${formatRupiah(subtotal)}`,
+                `*TOTAL BAYAR: ${formatRupiah(total)}*`,
+                `========================`,
+                `Pengiriman: Via Gift / Trade In-Game`,
+                `Mohon diproses ya min, terima kasih!`
             ];
-
-            if (appliedVoucher) {
-                lines.push(`Voucher (${appliedVoucher.code}): -${formatRupiah(discount)}`);
-            }
-
-            lines.push(`*TOTAL BAYAR: ${formatRupiah(total)}*`);
-            lines.push(`========================`);
-            lines.push(`Pengiriman: Via Gift / Trade In-Game`);
-            lines.push(`Mohon diproses ya min, terima kasih!`);
 
             return lines.join("\n");
         }
@@ -1352,14 +1246,11 @@
                 }
 
                 if (merged.length > 0) {
-                    // Gabungkan data dari Google Sheets berdasarkan ID agar kategori lain yang belum di-publish tidak hilang
+                    // Murni 100% mengikuti isi Google Sheets agar item yang dihapus/di-HIDE tidak muncul kembali
+                    PRODUCTS = merged;
                     const productMap = new Map(PRODUCTS.map((p) => [p.id, p]));
-                    merged.forEach((item) => {
-                        productMap.set(item.id, item);
-                    });
-                    PRODUCTS = Array.from(productMap.values());
 
-                    // Bersihkan keranjang jika ada item yang baru saja diubah menjadi HIDE atau HABIS
+                    // Bersihkan keranjang jika ada item yang baru saja dihapus atau diubah menjadi HIDE / HABIS
                     cart = cart.filter((item) => {
                         const latest = productMap.get(item.id);
                         if (!latest) return false;
@@ -1367,7 +1258,6 @@
                         return st !== "HIDE" && st !== "FALSE" && !isOutOfStock(latest);
                     });
 
-                    document.getElementById("sheetSyncBadge")?.classList.remove("hidden");
                     syncCartUI();
                     renderProducts(true);
                 }
@@ -1454,9 +1344,20 @@
                 const id = btn.dataset.id;
                 const action = btn.dataset.action;
                 if (!id) return;
-                if (action === "add") addToCart(id);
+                if (action === "add") {
+                    const qtyInput = document.querySelector(`input[data-add-qty="${CSS.escape(id)}"]`);
+                    const qtyVal = qtyInput ? parseInt(qtyInput.value, 10) || 1 : 1;
+                    addToCart(id, qtyVal);
+                }
                 else if (action === "inc") updateQty(id, 1);
                 else if (action === "dec") updateQty(id, -1);
+            });
+
+            document.getElementById("productGrid")?.addEventListener("change", (e) => {
+                const input = e.target.closest("input[data-qty-input]");
+                if (!input) return;
+                const id = input.dataset.id;
+                if (id) setCartQty(id, input.value);
             });
 
             document.getElementById("cartItemsList")?.addEventListener("click", (e) => {
@@ -1468,6 +1369,13 @@
                 if (action === "inc") updateQty(id, 1);
                 else if (action === "dec") updateQty(id, -1);
                 else if (action === "remove") removeFromCart(id);
+            });
+
+            document.getElementById("cartItemsList")?.addEventListener("change", (e) => {
+                const input = e.target.closest("input[data-cart-qty-input]");
+                if (!input) return;
+                const id = input.dataset.id;
+                if (id) setCartQty(id, input.value);
             });
 
             document.getElementById("paymentMethodsGrid")?.addEventListener("click", (e) => {
@@ -1506,15 +1414,6 @@
                 if (e.target.value.trim()) {
                     document.getElementById("usernameError")?.classList.add("hidden");
                 }
-            });
-
-            document.getElementById("applyVoucherBtn")?.addEventListener("click", applyVoucher);
-            document.getElementById("removeVoucherBtn")?.addEventListener("click", () => {
-                appliedVoucher = null;
-                const vInput = document.getElementById("voucherInput");
-                if (vInput) vInput.value = "";
-                hideVoucherFeedback();
-                syncCartUI();
             });
 
             document.getElementById("checkoutWaBtn")?.addEventListener("click", () => {
